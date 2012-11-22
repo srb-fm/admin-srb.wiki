@@ -4,8 +4,8 @@
 * Sendeablaufsteuerung (dazu gehören zahlreiche weitere Module)
 * Automatisierter Sendungsaustausch
 * Inventarverwaltung
-* Verleihs von Reportagetechnik
+* Verwaltung zum Verleih von Reportagetechnik
 * Umfangreiche Statistiken in allen Bereichen
 * Ablaufverfolgung aller automatisierten Vorgänge 
-* Fehlermeldung aller automatisierten Vorgänge
-* Archivsystem für Media-Daten (Audio-Dateien, Sende-Protokolle)
+* Infosystem zu automatisierten Vorgängen und Fehlerlogging
+* Automatisiertes Archivsystem für Media-Daten (Audio-Dateien, Audio-Sende-Protokolle)
