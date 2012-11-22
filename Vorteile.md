@@ -1,0 +1,1 @@
+Für die Redaktion, Produktion und Ausspielung von Sendungen in Bürgerradios sind eine Vielzahl von Vorgängen und Werkzeugen nötig.  
