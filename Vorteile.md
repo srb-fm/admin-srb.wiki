@@ -14,6 +14,10 @@ Für die Redaktion, Produktion und Ausspielung von Sendungen in Bürgerradios si
 * Automatisierte Duplizierung von wöchentlichen Sendungen 
 * Automatisierte Wiederholung von Erstsendungen vom Audioprotokoll
 * Automatiserte Podcasterzeugung und Bereitstellung
+* Anzeige des atuell gespielten Titels auf Webseiten möglich
+* Automatisierte Programmvorschau auf Webseiten oder Smartphoneapps
 * Umfangreiche Statistiken zu Sendungen, Radiomachern
 * Überwachung des Systems auch "außer Haus" z.B. per Smartphone möglich
 * Durch OpenSource keine Lizenzkosten
+
+Damit ist es möglich, mit relativ geringem personellem Aufwand ein abwechslungsreiches Radioprogramm zu gestalten und zu administireren. Doppelte Arbeit z.B. bei der sog. Sendeanmeldung und der spaäteren Ausspielung der Sendung werden vermieden. 
