@@ -23,4 +23,4 @@ Für die Redaktion, Produktion und Ausspielung von Sendungen in Bürgerradios si
 * Überwachung des Systems auch "außer Haus" z.B. per Smartphone möglich
 * Durch OpenSource keine Lizenzkosten
 
-Damit ist es möglich den administrativen Aufwand für ein abwechslungsreiches Radioprogramm überschaubar zu halten. Doppelte Arbeit z.B. bei der sog. Sendeanmeldung und der späteren Ausspielung der Sendung werden vermieden. Statistiken "fallen praktisch nebenbei ab". 
+Damit ist es möglich den administrativen Aufwand für ein abwechslungsreiches Radioprogramm überschaubar zu halten. Doppelte Arbeit z.B. bei der sog. Sendeanmeldung und der späteren Ausspielung der Sendung oder der Bereitstellung als Podcast werden vermieden. Statistiken "fallen praktisch nebenbei ab". 
