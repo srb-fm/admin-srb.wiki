@@ -3,4 +3,10 @@ Für die Redaktion, Produktion und Ausspielung von Sendungen in Bürgerradios si
 * Zugang von jedem Rechner des Hausnetzwerkes möglich
 * Keine Installationen auf den Clients nötig
 * Sendeverwaltung steuert mAirList direkt
-* deshalb für normale Bediener keien Kenntisse in mAirlist nötig
+* deshalb für normale Bediener keine Kenntisse in mAirlist nötig
+* Automatisierte Archivierung der Sendungen 
+* Automatisierte Protokollierung des Sendesignals
+* Automatisierte Umschaltung der Sendequellen (Studios, VP-Playout)
+* Automatisierte Übernahme von Vorproduktionen von externen Studios/ Radiomachern
+* Automatisierte Übergabe von Sendungen an andere Sender (noch in Arbeit)
+
