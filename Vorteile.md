@@ -15,7 +15,7 @@ Für die Redaktion, Produktion und Ausspielung von Sendungen in Bürgerradios si
 * Automatisierte Wiederholung von Erstsendungen vom Audioprotokoll
 * Automatiserte Podcasterzeugung und Bereitstellung
 * Automatisierte Zusammenstellung von Jingles, Zeitansagen, Nachrichtenbeiträgen
-* Felxible Planung und Ausspielung von Kurzbeiträgen, ohne Raudioautomationskenntnisse
+* Flexible Planung und Ausspielung von Kurzbeiträgen, ohne Raudioautomationskenntnisse
 * Anzeige des aktuell gespielten Titels auf Webseiten möglich
 * Automatisierte Programmvorschau auf Webseiten oder Smartphoneapps
 * Umfangreiche Statistiken zu Sendungen, Radiomachern
