@@ -9,11 +9,12 @@ Für die Redaktion, Produktion und Ausspielung von Sendungen in Bürgerradios si
 * Umfangreiche Suchmöglichkeiten für archivierte Sendungen
 * Automatisierte Protokollierung des Sendesignals
 * Automatisierte Umschaltung der Sendequellen (Studios, VP-Playout)
-* Automatisierte Übernahme von Vorproduktionen von externen Studios/ Radiomachern
+* Automatisierte Übernahme, mp3-Validating und mp3-Gaining von Vorproduktionen von externen Studios/ Radiomachern
 * Automatisierte Übergabe von Sendungen an andere Sender (noch in Arbeit)
 * Automatisierte Duplizierung von wöchentlichen Sendungen 
 * Automatisierte Wiederholung von Erstsendungen vom Audioprotokoll
-* Automatiserte Podcasterzeugung und Bereitstellung
+* Automatiserte Podcasterzeugung und Online-Bereitstellung
+* Halbautomatisiertes id3-Tag und mp3-Gain-System 
 * Automatisierte Zusammenstellung von Jingles, Zeitansagen, Nachrichtenbeiträgen
 * Flexible Planung und Ausspielung von Kurzbeiträgen, ohne Raudioautomationskenntnisse
 * Anzeige des aktuell gespielten Titels auf Webseiten möglich
