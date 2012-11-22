@@ -2,11 +2,18 @@ Für die Redaktion, Produktion und Ausspielung von Sendungen in Bürgerradios si
 * Einheitlicher Zugang für Verwaltungsvorgänge (z.B. Nutzeranmeldungen) und Sendevorgänge
 * Zugang von jedem Rechner des Hausnetzwerkes möglich
 * Keine Installationen auf den Clients nötig
+* Keine Spezialkenntisse zur Bedienung nötig
 * Sendeverwaltung steuert mAirList direkt
 * deshalb für normale Bediener keine Kenntisse in mAirlist nötig
 * Automatisierte Archivierung der Sendungen 
+* Umfangreiche Suchmöglichkeiten für archivierte Sendungen
 * Automatisierte Protokollierung des Sendesignals
 * Automatisierte Umschaltung der Sendequellen (Studios, VP-Playout)
 * Automatisierte Übernahme von Vorproduktionen von externen Studios/ Radiomachern
 * Automatisierte Übergabe von Sendungen an andere Sender (noch in Arbeit)
-
+* Automatisierte Duplizierung von wöchentlichen Sendungen 
+* Automatisierte Wiederholung von Erstsendungen vom Audioprotokoll
+* Automatiserte Podcasterzeugung und Bereitstellung
+* Umfangreiche Statistiken zu Sendungen, Radiomachern
+* Überwachung des Systems auch "außer Haus" z.B. per Smartphone möglich
+* Durch OpenSource keine Lizenzkosten
