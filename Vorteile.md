@@ -4,7 +4,7 @@ Für die Redaktion, Produktion und Ausspielung von Sendungen in Bürgerradios si
 * Keine Installationen auf den Clients nötig
 * Keine Spezialkenntisse zur Bedienung nötig
 
-* Erstellung der 
+Erstellung der 
 
 1. rechtlichen Sendeanmeldung 
 2. Terminierung des Play-Outs
@@ -12,7 +12,7 @@ Für die Redaktion, Produktion und Ausspielung von Sendungen in Bürgerradios si
 4. Sendaaustausch mit anderen Sendern
 5. und Archivierung in einem Schritt
 
-* deshalb keine doppelte "Buchführung" nötig (z.B. Verwaltung und Radioautomation)
+deshalb keine doppelte "Buchführung" nötig (z.B. Verwaltung und Radioautomation)
 
 * Sendeverwaltung steuert mAirList direkt
 * deshalb für normale Bediener keine Kenntisse in mAirlist nötig
