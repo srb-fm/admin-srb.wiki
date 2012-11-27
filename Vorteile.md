@@ -6,11 +6,11 @@ Für die Redaktion, Produktion und Ausspielung von Sendungen in Bürgerradios si
 * Sendeverwaltung steuert mAirList direkt
 * deshalb für normale Bediener keine Kenntisse in mAirlist nötig
 * Erstellung der 
-** rechtlichen Sendeanmeldung 
-** Terminierung des Play-Outs
-** Podcasing
-** Sendaaustausch mit anderen Sendern
-** und Archivierung in einem Schritt
+ ** rechtlichen Sendeanmeldung 
+ ** Terminierung des Play-Outs
+ ** Podcasing
+ ** Sendaaustausch mit anderen Sendern
+ ** und Archivierung in einem Schritt
 * deshalb keine doppelte "Buchführung" nötig (z.B. Verwaltung und Radioautomation)
 * Automatisierte Archivierung der Sendungen 
 * Umfangreiche Suchmöglichkeiten für archivierte Sendungen
