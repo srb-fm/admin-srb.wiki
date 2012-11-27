@@ -5,6 +5,8 @@ Für die Redaktion, Produktion und Ausspielung von Sendungen in Bürgerradios si
 * Keine Spezialkenntisse zur Bedienung nötig
 * Sendeverwaltung steuert mAirList direkt
 * deshalb für normale Bediener keine Kenntisse in mAirlist nötig
+* Erstellung der rechtlichen Sendeanmeldung und Terminierung des Play-Outs in einem Schritt
+* deshalb keine doppelte "Buchführung" nötig (z.B. Verwaltung und Radioautomation)
 * Automatisierte Archivierung der Sendungen 
 * Umfangreiche Suchmöglichkeiten für archivierte Sendungen
 * Automatisierte Protokollierung des Sendesignals
