@@ -8,11 +8,11 @@ Erstellung der
 
 1. rechtlichen Sendeanmeldung 
 2. Terminierung des Play-Outs
-3. Podcasing
-4. Sendaaustausch mit anderen Sendern
-5. und Archivierung in einem Schritt
+3. Podcasting
+4. Sendeaustausch mit anderen Sendern
+5. und Archivierung 
 
-deshalb keine doppelte "Buchführung" nötig (z.B. Verwaltung und Radioautomation)
+in einem Schritt, deshalb keine "Doppelbedienung" nötig (z.B. Verwaltung und Radioautomation)
 
 * Sendeverwaltung steuert mAirList direkt
 * deshalb für normale Bediener keine Kenntisse in mAirlist nötig
