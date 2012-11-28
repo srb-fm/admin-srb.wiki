@@ -16,7 +16,7 @@ in einem Schritt, deshalb keine "Doppelbedienung" nötig (z.B. Verwaltung und Ra
 
 * Sendeverwaltung steuert mAirList direkt
 * deshalb für normale Bediener keine Kenntisse in mAirlist nötig
-* kompfortable Vorhörmöglichkeit geplanter Sendungen
+* Kompfortable Vorhörmöglichkeit geplanter Sendungen
 * Automatisierte Archivierung der Sendungen 
 * Umfangreiche Suchmöglichkeiten für archivierte Sendungen
 * Automatisierte Protokollierung des Sendesignals
