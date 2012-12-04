@@ -6,7 +6,7 @@
 * Sendeablaufsteuerung (dazu gehören zahlreiche weitere Module)
 [[img/admin-srb-sg-cal.png]]
 * Automatisierter Sendungsaustausch
-[[img/admin-srb-vp.png]]
+[[img/admin-srb-sg-vp.png]]
 * Inventarverwaltung
 * Verwaltung zum Verleih von Reportagetechnik
 * Umfangreiche Statistiken in allen Bereichen
