@@ -2,6 +2,7 @@
 * Adressverwaltung (Nutzer- bzw. Radiomacherverwaltung)
 [[img/admin-srb-ad.png]]
 * Sendeverwaltung (Registrierung, Terminierung und Play-Out von Sendungen)
+[[img/admin-srb-sg.png]]
 * Sendeablaufsteuerung (dazu gehören zahlreiche weitere Module)
 * Automatisierter Sendungsaustausch
 * Inventarverwaltung
