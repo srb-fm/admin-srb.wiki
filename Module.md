@@ -4,7 +4,9 @@
 * Sendeverwaltung (Registrierung, Terminierung und Play-Out von Sendungen)
 [[img/admin-srb-sg.png]]
 * Sendeablaufsteuerung (dazu gehören zahlreiche weitere Module)
+[[img/admin-srb-sg-cal.png]]
 * Automatisierter Sendungsaustausch
+[[img/admin-srb-vp.png]]
 * Inventarverwaltung
 * Verwaltung zum Verleih von Reportagetechnik
 * Umfangreiche Statistiken in allen Bereichen
