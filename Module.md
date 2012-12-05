@@ -1,5 +1,5 @@
 ### Das System besteht aus folgenden Modulen
-* Adressverwaltung (Nutzer- bzw. Radiomacherverwaltung)
+* **Adressverwaltung (Nutzer- bzw. Radiomacherverwaltung)**
 [[img/admin-srb-ad.png]]
 * Sendeverwaltung (Registrierung, Terminierung und Play-Out von Sendungen)
 [[img/admin-srb-sg.png]]
