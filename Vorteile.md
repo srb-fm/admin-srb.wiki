@@ -4,6 +4,8 @@ Für die Redaktion, Produktion und Ausspielung von Sendungen in Bürgerradios si
 * Keine Installationen auf den Clients nötig
 * Keine Spezialkenntisse zur Bedienung nötig
 
+[[img/admin-srb-sg-detail.png]]
+
 Erstellung der 
 
 1. rechtlichen Sendeanmeldung 
