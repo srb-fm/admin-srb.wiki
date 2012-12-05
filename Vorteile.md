@@ -16,6 +16,8 @@ Erstellung der
 
 in einem Schritt, deshalb keine "Doppelbedienung" nötig (z.B. Verwaltung und Radioautomation)
 
+[[img/admin-srb-sg-detail-1.png]]
+
 * Sendeverwaltung steuert mAirList direkt
 * deshalb für normale Bediener keine Kenntisse in mAirlist nötig
 * Kompfortable Vorhörmöglichkeit geplanter Sendungen
@@ -36,5 +38,7 @@ in einem Schritt, deshalb keine "Doppelbedienung" nötig (z.B. Verwaltung und Ra
 * Umfangreiche Statistiken zu Sendungen, Radiomachern
 * Überwachung des Systems auch "außer Haus" z.B. per Smartphone möglich
 * Durch OpenSource keine Lizenzkosten
+
+[[img/admin-srb-sg-detail-2.png]]
 
 Damit ist es möglich den administrativen Aufwand für ein abwechslungsreiches Radioprogramm überschaubar zu halten. Doppelte Arbeit z.B. bei der sog. Sendeanmeldung und der späteren Ausspielung der Sendung oder der Bereitstellung als Podcast werden vermieden. Statistiken "fallen praktisch nebenbei ab". 
