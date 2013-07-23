@@ -22,3 +22,9 @@ Einstellungen sind im SRB-Intranet unter folgender Bezeichnung zu finden:
 * Einst. News von extern laden
 Der Zeitgesteuerte Aufruf des Tools ist in der crontab des Servers hinterlegt
 
+## Benötigte Audio-Dateien
+Folgende Audiodateien müssen in dem Ordner bereitstehen, der in der entspr. Einstellung angegeben wurde:
+* News_ext_Automation_Bed.wav
+* News_ext_Automation_Intro.wav
+* News_ext_Automation_Closer.wav
+
