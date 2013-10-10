@@ -1,7 +1,7 @@
 ### Gesendete Audio-Dateien archivieren
 
 ## Allgemein
-Die gesendeten VP's werden nur für einen bestimmten Zeitraum im sog. Play-Out-Verzeicnis vorgehalten. Danach werden sie in ein Archiv mit entsprechenden Jahres-Ordnern kopiert.
+Die gesendeten VP's werden nur für einen bestimmten Zeitraum im sog. Play-Out-Verzeichnis vorgehalten. Danach werden sie in ein Archiv mit entsprechenden Jahres-Ordnern kopiert.
 
 ## Arbeitsschritte der Automation für die Archivierung
 * Konfiguration aus Einstellungen holen
