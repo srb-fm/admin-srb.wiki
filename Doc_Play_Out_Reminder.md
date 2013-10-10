@@ -9,7 +9,7 @@ einen Mitarbeiter anraten.
 * Sendungen die live gesendet werden sollen suchen und loggen
 
 ## Nötige Bearbeitung durch "Chef vom Dienst"
-* Die Benachrichtigung per Twitter erfolgt ca. eine Stunde und ca 15 Minuten vor dem Sendestart.
+* Die Benachrichtigung per Twitter erfolgt zweimal (1. ca. eine Stunde, 2. ca 15 Minuten vor dem Sendestart)
 * Es sind die Sendebuchungen und die Bereitschft in den Studios oder Übertragungorten zu überpüfen
 
 ## Einstellungen
