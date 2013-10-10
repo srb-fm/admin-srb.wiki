@@ -1,4 +1,4 @@
-### Audio-Protokoll archiieren
+### Audio-Protokoll archivieren
 
 ## Allgemein
 Dieses Script archiviert die rechtlich geforderten Sendemitschnitte. Ist die gesetzliche Aufbewahrungsfrist abgelaufen, werden sie gelöscht. Außerdem löscht dieses Script alte Log-Dateien des Action und Errortracking-Systems in der Datenbank.
