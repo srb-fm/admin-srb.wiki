@@ -1,4 +1,4 @@
-### Gesendete Titel loggen
+### Erinnerung an Livesendungen
 
 ## Allgemein
 Dieses Script ermittelt Sendungen die eine Pruefung oder Beachtung durch
