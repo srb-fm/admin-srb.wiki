@@ -5,8 +5,9 @@ Dieses Script durchsucht die Logs nach Notifications und Errors um sie zu twitte
 
 ## Arbeitsschritte der Automation
 * Konfiguration aus Einstellungen holen
-* Errors suchen und twittern
-* Notifications suchen und twittern
+* Errors suchen und als Message twittern
+* Actions suchen und als Tweet senden
+* Notifications suchen und als Message twittern
 
 ## Einstellungen
 Einstellungen sind im SRB-Intranet unter folgender Bezeichnung zu finden: 
