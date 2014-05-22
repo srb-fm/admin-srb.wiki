@@ -10,6 +10,7 @@ Regelmäßig wiederkehrende Sendungen können mit diesem Tool automatisiert gebu
 
 ## Nötige Bearbeitung durch "Chef vom Dienst"
 * Eventuell Audio-Datei zuordnen, abgleichen
+* Bei Live-Sendungen Haken "Live" setzen (wurde durch Dublikator zurückgesetzt)
 * Sendeanmeldung drucken oder weiterleiten
 * Sendung freischalten
 
