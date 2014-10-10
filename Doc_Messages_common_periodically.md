@@ -12,3 +12,8 @@ Zeigt an, dass der Podcast (Dateiname) auf den Webserver übertragen wurde.
 
 ### Programmvorschau ab nn Uhr uebertragen
 Zeigt an, dass die Programmvorschau auf der Webseite aktualisiert wurde.
+
+### Sendung: Dateiname oder Titel
+Zeigt an, dass für die kommende Stunde Sendungen zum Ausspielen oder Übertragen vorbereitet wurden. Diese werden zur Zeit noch von mAirlist ausgespielt. Sollte hier nicht die erwartete Sendung angezeigt werden, liegt entweder ein Fehler im System vor oder, was häufiger vorkommt, ein Buchungsfehler. Also in der Sendebuchung wurde die Sendung nciht gebucht, auf eine falsche Zeit, oder die wurde nicht freigeschaltet.
+
+### 
