@@ -1,7 +1,7 @@
 ### Log-Tweeter
 
 ## Allgemein
-Dieses Script durchsucht die Logs nach Notifications und Errors um sie zu twittern. Damit ist eine zeitnahe Kontrolle des Sendesystems möglich. Die Tweets weren nur an nicht öffentliche Accounts abgesetzt.
+Dieses Script durchsucht die Logs nach Notifications und Errors um sie zu twittern. Damit ist eine zeitnahe Kontrolle des Sendesystems möglich. Die Tweets werden nur an nicht öffentliche Accounts abgesetzt.
 
 ## Arbeitsschritte der Automation
 * Konfiguration aus Einstellungen holen
