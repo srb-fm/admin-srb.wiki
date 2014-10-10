@@ -17,4 +17,4 @@ Zeigt an, dass die Programmvorschau auf der Webseite aktualisiert wurde.
 Zeigt an, dass für die kommende Stunde Sendungen zum Ausspielen oder Übertragen vorbereitet wurden. Diese werden zur Zeit noch von mAirlist ausgespielt. Sollte hier nicht die erwartete Sendung angezeigt werden, liegt entweder ein Fehler im System vor oder, was häufiger vorkommt, ein Buchungsfehler. Also in der Sendebuchung wurde die Sendung nciht gebucht, auf eine falsche Zeit, oder die wurde nicht freigeschaltet.
 
 ### Sendequellen: nnnnnn
-Zeigt an, aus welcher Quelle in der kommenden Stunde gesendet wird. (01: Studio 1, 02: Studio 2, 03: VP/Stream) 
+Zeigt an, aus welcher Quelle in der kommenden Stunde gesendet wird. (01: Studio 1, 02: Studio 2, 03: VP/Stream). Aus dieser Meldung kann z.B. entnommen werden, ob es eine fehlerhafte Buchung der Sendung gab, wenn nicht das erwartete Programm gesendet wird. 
