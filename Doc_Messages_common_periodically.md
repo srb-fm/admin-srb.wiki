@@ -1,4 +1,4 @@
-# Statusmeldungen
+# Statusmeldungen, regelmäßig
 Eine Zusammenfassung der wichtigsten Meldungen des Info-Systems, geordnet nach dem zeitlichen Stundenverlauf
 
 ### Audio-Protokoll archiviert
