@@ -1,4 +1,5 @@
 # Statusmeldungen, unregelmäßig
+Eine Zusammenfassung der wichtigsten Meldungen des Info-Systems.
 
 ### Podcast hochgeladen: Dateiname
 Zeigt an, dass der Podcast (Dateiname) auf den Webserver übertragen wurde.
