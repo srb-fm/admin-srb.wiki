@@ -7,6 +7,9 @@ Zeigt an, dass der Mitschnitt des Sendesignals korrekt zu laufen scheint. Die Au
 ### Programmvorschau ab nn Uhr uebertragen
 Zeigt an, dass die Programmvorschau auf der Webseite aktualisiert wurde.
 
+### Externe News bearbeitet und in Play-Out bereitgestellt: Zeit
+Zeigt an, dass die Nachrichtensendung von extern geladen, bearbeitet und fürs Senden bereitgestellt wurde.
+
 ### Sendung: Dateiname oder Titel
 Zeigt an, dass für die kommende Stunde Sendungen zum Ausspielen oder Übertragen vorbereitet wurden. Diese werden zur Zeit noch von mAirlist ausgespielt. Sollte hier nicht die erwartete Sendung angezeigt werden, liegt entweder ein Fehler im System vor oder, was häufiger vorkommt, ein Buchungsfehler. Also in der Sendebuchung wurde die Sendung nciht gebucht, auf eine falsche Zeit, oder die wurde nicht freigeschaltet.
 
