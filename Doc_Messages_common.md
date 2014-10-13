@@ -21,3 +21,10 @@ Erinnert den Chef vom Dienst, dass zwar Sendungen gebucht, aber nicht freigescha
 ### Mitschnitt vorbereitet: Titel
 Zeigt an, dass der Mitschnitt einer Live-Sendung vorbereitet und durchgeführt wird.
 
+### Gebucht, bitte pruefen: Titel
+Erinnert den Chef vom Dienst, dass die automatisierten Sendungen für die kommende Woche gebucht worden sind.
+
+### WH von Proto bearbeitet: Dateiname
+Zeigt an, dass die Sendung (Dateiname) aus dem Audio-Protokoll der Erstsendung bearbeitet und fürs Senden als Wiederholung bereitgestellt wurde.
+
+
