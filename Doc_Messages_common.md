@@ -8,3 +8,16 @@ Zeigt an, dass der Stream-Server im Haus als auch der externe Stream-Server lauf
 
 ### VP bearbeitet: Dateiname
 Zeigt an, dass die Sendung (Dateiname) von extern übernommen wurde. Sie muß ggfls noch freigeschaltet werden. Außerdem ist Hördauer/mp3-Tag Anpassung vorzunehmen.
+
+### VP nach extern bearbeitet: Dateiname
+Zeigt an, dass die Sendung (Dateiname) NACH extern bearbeitet wurde. Die Sendung steht damit anderen Sender zur Übernahme zur Verfügung.
+
+### Achtung, Sendung aus Studio/ von ISDN o.a. vorgesehen: Datum/Zeit/Titel
+Erinnert den Chef vom Dienst, dass ev. Studio oder Übertragungstechnik für Live-Sendungen bereit gemacht werden muß.
+
+### Achtung, Sendung nicht freigeschalten: Datum/Zeit/Titel
+Erinnert den Chef vom Dienst, dass zwar Sendungen gebucht, aber nicht freigeschaltet sind
+
+### Mitschnitt vorbereitet: Titel
+Zeigt an, dass der Mitschnitt einer Live-Sendung vorbereitet und durchgeführt wird.
+
