@@ -12,4 +12,7 @@ Eine Zusammenfassung der wichtigsten Fehlermeldungen des Info-Systems.
 * Meldung einer Funktion, die von Modulen verwendet wird, die Verbindungen zu externen Servern aufbauen. Dazu gehören z.B. OnAir-Anzeige, Programmvorschau, Podcastübertragung, Streamstatistik. In der Regel folgen darauf weitere Fehlermeldungen die erkennen lassen um welches Modul es sich handelt.
 
 ### copy_files_to_dir_retry Error: [Errno 2] No such file or directory: 
-* Meldung einer Funktion die von mehreren Modulen zum Kopieren von Dateien verwendet wird. Am angegebenen Pfad, z.B. ..../Transfer_Play_Out/mp3gain kann man erkennen, dass es sich um einen Fehler des mp3Gain-Watchdogs handlet. Möglicherweise wurde die Datei geändert während die mp3Gain-Prüfung lief oder man hat vorzeitig versucht zu kopieren oder zu löschen...
+* Meldung einer Funktion die von mehreren Modulen zum Kopieren von Dateien verwendet wird. Am angegebenen Pfad, z.B. ..../Transfer_Play_Out/mp3gain kann man erkennen, dass es sich um einen Fehler des mp3Gain-Watchdogs handelt. In der Regel müßte eine weitere Meldung kommen, die den Fehler eingrenzt.
+
+### Fehler beim Kopieren nach mp3Gaining: (Dateiname)
+Möglicherweise wurde die Datei geändert während die mp3Gain-Prüfung lief oder man hat vorzeitig versucht zu kopieren oder zu löschen... 
