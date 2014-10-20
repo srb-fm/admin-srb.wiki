@@ -15,4 +15,7 @@ Eine Zusammenfassung der wichtigsten Fehlermeldungen des Info-Systems.
 * Meldung einer Funktion die von mehreren Modulen zum Kopieren von Dateien verwendet wird. Am angegebenen Pfad, z.B. ..../Transfer_Play_Out/mp3gain kann man erkennen, dass es sich um einen Fehler des mp3Gain-Watchdogs handelt. In der Regel müßte eine weitere Meldung kommen, die den Fehler eingrenzt.
 
 ### Fehler beim Kopieren nach mp3Gaining: (Dateiname)
-Möglicherweise wurde die Datei geändert während die mp3Gain-Prüfung lief oder man hat vorzeitig versucht zu kopieren oder zu löschen... 
+* Möglicherweise wurde die Datei geändert während die mp3Gain-Prüfung lief oder man hat vorzeitig versucht zu kopieren oder zu löschen... 
+
+### Webserver fuer PlayOut-Logging nicht erreichbar
+* Der aktuell gespielte Titel kann nicht in die Datenbank des externen Servers übertragen werden. Die OnAir-Anzeige und die Seite "Programm" auf www.srb.fm wird nicht aktualisiert.
