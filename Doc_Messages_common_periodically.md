@@ -20,4 +20,13 @@ Zeigt an, aus welcher Quelle in der kommenden Stunde gesendet wird. (01: Studio 
 Zeigt an, dass für die kommende Stunde Infotime-Beiträge zum Ausspielen vorbereitet werden. 
 
 ### Magazin: Dateiname oder Titel
-Zeigt an, dass für die kommende Stunde Magazin-Beiträge zum Ausspielen vorbereitet werden. 
+Zeigt an, dass für die kommende Stunde Magazin-Beiträge zum Ausspielen vorbereitet werden.
+
+### OnAir Magazine next: Dateiname
+Zeigt an welcher Magazinbeitrag als nächstes zur Ausspielung kommt
+
+### OnAir next: Dateiname
+Zeigt an, welche Vorproduktion (oder Livestream) als nächstes zum Ausspielen kommt
+
+### Musik-Playlist Rotation vorbereitet
+Zeigt an, dass Musiktitel in die MPD - Warteschlange geladen worden sind
