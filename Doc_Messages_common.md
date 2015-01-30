@@ -28,4 +28,7 @@ Erinnert den Chef vom Dienst, dass die automatisierten Sendungen für die kommen
 ### WH von Proto bearbeitet: Dateiname
 Zeigt an, dass die Sendung (Dateiname) aus dem Audio-Protokoll der Erstsendung bearbeitet und fürs Senden als Wiederholung bereitgestellt wurde.
 
+### Rotation extra: Bezeichnung
+Zeigt an, dass zusätzliche Musiktitel zur MPD - Warteschlage zugefügt worden sind
+
 
