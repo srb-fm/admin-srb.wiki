@@ -8,12 +8,21 @@ Alternative Playlists ersetzen die Standard-Playlist vollständig
 ## Extra
 Extra-Playlist ergänzen die Standardplaylist aus Extra-Quellen
 
-## Einstellungen
+## Einstellung generell (Einst. Musik-Rotation)
+ * Hauptpfad zur mpd-db
+ * Unterpfad zu Musik
+ * Unterpfad zu Instrumental (Füllmusik)
+ * Alternative Playlist on/off
+ * Extra Playlist on/off
+ * Länge der Standard/ Alternativ-Playlist
+ * Länge der zusätzlichen Extra-Playlist (diese wird mit Standard, oder Alternativ gemixt)
+
+## Einstellungen für Alternative und Extra
 Jede Playlist verfügt über folgende Optionen.
  * on/off
  * Gültigkeit für Wochentag: 
   *  Mo-So: 0-6 
   * 8 fuer jeden Tag
   * z.B. Tage Mi, Do, Fr: 234
- * Uhrzeit: 11-22
+ * Uhrzeit, z.B: 11-22
  * Pfad-Ordner für MPD, aus dem die Dateien gespielt werden
