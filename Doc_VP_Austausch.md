@@ -3,6 +3,7 @@ Die Module beamer_vp und beamer_vp_periodisch stellen Vorproduktionen für den P
 Die Unterschiede der beiden Module bziehen sich auf
  * Sporadisch bereitgestellte Beiträge und Sendungen und
  * Regelmäßig bereitgestellte Sendungen
+
 Dateien, die älter als die in den Einst. hinterlegten Tage sind werden durch die Module gelöscht.
 
 ## Sporadische Bereitstellung
