@@ -1,8 +1,8 @@
 ### BackUp von Media-Dateien und Datenbank
 
 **Zur Datensicherung gehört:**
-* 1. Sicherung der Datenbank durch Firebird-Scripte
-* 2. Sicherung von Medien-Dateien (Audios) aus Play-Out und Archiv
+ 1. Sicherung der Datenbank durch Firebird-Scripte
+ 2. Sicherung von Medien-Dateien (Audios) aus Play-Out und Archiv
 
 
 **1. Datenbanksicherung**
