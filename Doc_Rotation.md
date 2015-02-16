@@ -19,6 +19,9 @@ Extra-Playlist ergänzen die Standardplaylist aus Extra-Quellen
 
 ## Einstellungen für Alternative und Extra
 Jede Playlist verfügt über folgende Optionen.
+ * Definition ob "extra" oder "alternate" wird in interner Bezeichnung vorgenommen:
+  * PO_Rotation_alternate_fortlaufendeNr 
+  * PO_Rotation_extra_fortlaufendeNr 
  * on/off
  * Gültigkeit für Wochentag: 
   *  Mo-So: 0-6 
