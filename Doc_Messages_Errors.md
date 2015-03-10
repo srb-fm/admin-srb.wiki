@@ -19,3 +19,6 @@ Eine Zusammenfassung der wichtigsten Fehlermeldungen des Info-Systems.
 
 ### Webserver fuer PlayOut-Logging nicht erreichbar
 * Der aktuell gespielte Titel kann nicht in die Datenbank des externen Servers übertragen werden. Die OnAir-Anzeige und die Seite "Programm" auf www.srb.fm wird nicht aktualisiert.
+
+### Podcast-mp3-Datei in Play-Out nicht gefunden: (Dateiname)
+* Die als Podcast auf den Webserver zu übertragende Datei befindet sich nicht im Play-Out-Verzeichnis. Möglicherweise liegt sie bereits im Archiv und soll erneut ausgespielt werden. Dazu muss sie aus dem Archiv in das Play-Out-Verzeichnis kopiert werden.
