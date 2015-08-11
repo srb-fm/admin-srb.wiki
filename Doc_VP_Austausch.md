@@ -7,8 +7,8 @@ Die Unterschiede der beiden Module bziehen sich auf
 Dateien, die älter als die in den Einst. hinterlegten Tage sind, werden durch die Module gelöscht.
 
 ## Sporadische Bereitstellung
-Dies erfolgt über das Setzen des Hakens "VP-Out" in der Sendeanmeldung der betreffenden Sendung. Für alle diese Dateien gilt ein Verzeichnis in der Cloud, z.B. Dropboxordner (Einzustellen über Admin-Einstellungen: Einst. VP extern zur Verfügung stellen, Beiträge)
+Dies erfolgt über das Setzen des Hakens "VP-Out" in der Sendeanmeldung der betreffenden Sendung. Für alle diese Dateien gilt ein Verzeichnis in der Cloud, z.B. Dropboxordner oder auf einem ftp-Server (Einzustellen über Admin-Einstellungen: Tool VP extern zur Verfügung stellen, Beiträge)
 
 
 ## Bereitstellung regelmäßiger Sendungen
-Dies erfolgt über die Einstellung der "automatisierten" Sendungen (Haken bei VP nach extern). Der Cloudordner wird ebenfalls in diesen Einstellungen definiert.
+Dies erfolgt über die Einstellung der "automatisierten" Sendungen (Sendungen-HF/ Einstellungen/ Automatisierte Sendungen). Es wird der Haken bei VP nach extern gesetzt. Der Cloudordner bzw. das ftp-Verzeichnis wird ebenfalls in diesen Einstellungen definiert.
