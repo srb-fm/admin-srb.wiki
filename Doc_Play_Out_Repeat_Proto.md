@@ -22,6 +22,11 @@ der Erstausstrahlung fuer Wiederholungssendungen (mp3-Dateien) bereit.
 
 ## Einstellungen
 Einstellungen sind im SRB-Intranet unter folgender Bezeichnung zu finden: 
-> Einst. Play-Out Wiederholung von Protokoll
+* Tool Play-Out Vorproduktionen von extern laden
+* Tool Play-Out Protokoll
+* Server Tools extern
+* Server Name etc.
+* Server Pfade (wird automatsch gewählt)
 
-* Der Zeitgesteuerte Aufruf des Tools ist in der crontab des Servers hinterlegt
+
+Der Zeitgesteuerte Aufruf des Tools ist in der crontab des Servers hinterlegt
