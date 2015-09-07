@@ -19,9 +19,12 @@ Dieses Script ermittelt welche Sendungen als Podcast auf dem Webserver [www.srb.
 
 ## Einstellungen
 Einstellungen sind im SRB-Intranet unter folgender Bezeichnung zu finden: 
-> Einst. Podcast Webseite
+* Tool Podcast Webseite
+* Server Tools extern
+* Server Name etc.
+* Server Pfade (wird automatsch gewählt)
 
-* Der Zeitgesteuerte Aufruf des Tools ist in der crontab des Servers hinterlegt
+Der Zeitgesteuerte Aufruf des Tools ist in der crontab des Servers hinterlegt
 
 ## Besonderheit
 Wird eine Original-mp3-Datei geändert, die schon hochgeladen wurde, wird sie automatisch nicht erneut übertragen! Um eine solche Datei erneut übertragen zu lassen, muss die Podcastdatei manuel (per ftp) auf dem Server gelöscht werden.
