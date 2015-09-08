@@ -12,7 +12,7 @@ Der Mitschnitt beginnt 30 Sekunden vor und endet 30 Sekunden nach der Ausstrahlu
 
 ## Einstellungen
 Einstellungen sind im Admin-SRB-Intranet unter folgender Bezeichnung zu finden: 
-> Einst. Live-Recording
+* Tool Live-Recording
 
 Der Zeitgesteuerte Aufruf des Tools ist in der crontab 
 * des Haupt-Servers und
