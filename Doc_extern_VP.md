@@ -1,7 +1,7 @@
 ### Übernahme von vorproduzierten Sendungen
 
 ## Allgemein
-Regelmäßige Sendungen, die in anderen Funkhäusern oder Studios produziert werden, können automatisert für die Sendung vorbereitet werden.
+Regelmäßige Sendungen, die in anderen Funkhäusern oder Studios produziert werden, können automatisiert für die Sendung vorbereitet werden.
 
 ## Arbeitsschritte der Automation für die Übernahme
 * Prüfen des entsprechenden Dropbox-Ordners und Kopie in Play-Out-Sendung
@@ -17,7 +17,7 @@ Regelmäßige Sendungen, die in anderen Funkhäusern oder Studios produziert wer
 
 ## Einstellungen
 Einstellungen sind im SRB-Intranet unter folgender Bezeichnung zu finden: 
-> Play-Out Wiederholung von Protokoll Einstellungen
+* Tool Play-Out Vorproduktionen von extern laden
 
 Der Zeitgesteuerte Aufruf des Tools ist in der crontab des Servers hinterlegt
 
