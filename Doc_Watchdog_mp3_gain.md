@@ -19,6 +19,6 @@ in ein anderes verschoben.
 
 ## Einstellungen
 Einstellungen sind im SRB-Intranet unter folgender Bezeichnung zu finden: 
-> Einst. Watch-Dog mp3gain
+* Tool Watch-Dog mp3gain
 
 * Der Zeitgesteuerte Aufruf des Tools ist in der crontab des Servers hinterlegt
