@@ -14,7 +14,7 @@ Die gesendeten VP's werden nur für einen bestimmten Zeitraum im sog. Play-Out-V
 
 ## Einstellungen
 Einstellungen sind im SRB-Intranet unter folgender Bezeichnung zu finden: 
-> Einst. Play-Out Archivierung
+* Tool Play-Out Archivierung
 
 * Der Zeitgesteuerte Aufruf des Tools ist in der crontab des Servers hinterlegt
 * Wurden für das jeweilige Jahr bei 7 Durchläufen keine Dateien zum Archivieren gefunden, wird sie für drei oder viermal ausgesetzt (übersprungen), gleiches gilt für's Löschen auf dem Play-Out-Server
