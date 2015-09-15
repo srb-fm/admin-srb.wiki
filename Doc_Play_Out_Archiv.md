@@ -18,7 +18,7 @@ Einstellungen sind im SRB-Intranet unter folgender Bezeichnung zu finden:
 
 Der Zeitgesteuerte Aufruf des Tools ist in der crontab des Servers hinterlegt.
 
-Wurden für das jeweilige Jahr bei 7 Durchläufen keine Dateien zum Archivieren gefunden, wird sie für drei oder viermal ausgesetzt (übersprungen), gleiches gilt für's Löschen auf dem Play-Out-Server
+Wurden für das jeweilige Jahr bei 7 Durchläufen keine Dateien zum Archivieren gefunden, wird sie für drei oder viermal ausgesetzt (übersprungen), gleiches gilt für's Löschen auf dem Play-Out-Server.
 
-Sender-Jingles (interne Kennung Jingle Nr. 05) werden zwar archiviert, aber nicht auf Play-Out gelöscht
+Sender-Jingles (interne Kennung Jingle Nr. 05) werden zwar archiviert, aber nicht auf Play-Out gelöscht.
 
