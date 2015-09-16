@@ -15,7 +15,7 @@ des Icecastservers die Angabe der Peaklisteners und speichert die Anzahl.
 
 ## Einstellungen
 Einstellungen sind im SRB-Intranet unter folgender Bezeichnung zu finden: 
-> Einst. Statistik Webstream-Hörer
+* Tool Statistik Webstream-Hörer
 
 * Der Zeitgesteuerte Aufruf des Tools ist in der crontab des Servers hinterlegt
 
