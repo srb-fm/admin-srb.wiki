@@ -19,7 +19,7 @@ Regelmäßig wiederkehrende Sendungen können mit diesem Tool automatisiert gebu
 * Intervalle: Wöchentlich, 14 Tage, xter Wochentag des Monats
 
 Einstellungen sind im Admin-SRB-Intranet unter folgender Bezeichnung zu finden: 
-> Einst. Play-Out Sendungs-Dublikator
+* Tool Play-Out Sendungs-Dublikator
 
 Der Zeitgesteuerte Aufruf des Tools ist in der crontab des Servers hinterlegt
 
