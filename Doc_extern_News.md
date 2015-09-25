@@ -19,7 +19,7 @@ Die Übernahme von extern produzierten Nachrichtensendungen erfolgt vollautomati
 
 ## Einstellungen
 Einstellungen sind im SRB-Intranet unter folgender Bezeichnung zu finden: 
-> Einst. News von extern laden
+* Tool News Elias von extern laden
 
 Der Zeitgesteuerte Aufruf des Tools ist in der crontab des Servers hinterlegt
 
