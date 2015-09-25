@@ -1,5 +1,6 @@
 ### Vorproduktionen auf Ausstauschplattform suchen
 Das Modul exchange_finder.py altaulisiert jede Stunde eine Tabelle mit den bereitgestellten Audio- und Meta-Dateien der Austauschplattform im Pool Beiträge.
+* Neue Beiträge werden im Logging-System gemeldet
 
 ### Vorproduktionen von Ausstauschplattform herunterladen
 Im Intra über das [Menü Senungen-HF/Übernahmen/Übernahmen aktuell ftp gesamt] lässt sich eine Liste, geordnet nach Sendern, mit den bereitstehenden Übernahmen anzeigen.
