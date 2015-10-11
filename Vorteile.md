@@ -26,7 +26,7 @@ in einem Schritt, deshalb keine "Doppelbedienung" nötig (z.B. Verwaltung und Ra
 * Automatisierte Protokollierung des Sendesignals
 * Automatisierte Umschaltung der Sendequellen (Studios, VP-Playout)
 * Automatisierte Übernahme, mp3-Validating und mp3-Gaining von Vorproduktionen von externen Studios/ Radiomachern
-* Automatisierte Übergabe von Sendungen an andere Sender (noch in Arbeit)
+* Automatisierte Übergabe von Sendungen an andere Sender
 * Automatisierte Duplizierung von wöchentlichen Sendungen 
 * Automatisierte Wiederholung von Erstsendungen vom Audioprotokoll
 * Automatiserte Podcasterzeugung und Online-Bereitstellung
