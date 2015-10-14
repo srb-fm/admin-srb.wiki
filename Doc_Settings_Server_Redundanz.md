@@ -2,18 +2,18 @@
 ### Allgemein
 Das Play-Out-System besteht aus Haupt-Server, Play-Out-Server und Stream-Server.
 Haupt- und Play-Out-Server sind redundant ausgeführt und arbeiten in der Regel in der jeweiligen "Linie":
-* Haupt-Server A (Server 3) --- Play-Out-Server A (Play-Out-Server-3)
-* Haupt-Server B (Server 4) --- Play-Out-Server B (Play-Out-Server-4)
+* Haupt-Server A --- Play-Out-Server A
+* Haupt-Server B --- Play-Out-Server B
 
 
 ### Grundeinstellungen Server
-* Server 3 ist aktiver Hauptserver mit Play-Out-Server-3 (A/A)
-* Server 4 ist fertig konfiguriert, siehe Anleitung: srb-server-4-settings
-* Server 4 laeuft bereits als redundanter Ersatzserver
+* Server A ist aktiver Hauptserver mit Play-Out-Server-A (A/A)
+* Server B ist fertig konfiguriert
+* Server B laeuft bereits als redundanter Ersatzserver
 
 
-### Server 4 (B) im Redundanzmodus
-* Syncronisation der Datenbank mit Server 3 (A)
+### Server B im Redundanzmodus
+* Syncronisation der Datenbank mit Server A
   Um 5:15 Uhr erfolgt die Synchronisation der Datenbank 
   mit der DB-Sicherung vom vorhergehenden Abend
 
