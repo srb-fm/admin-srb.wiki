@@ -20,5 +20,6 @@ Identische Tools, aber Konfiguration abhängig von verwendeten Hauptserver.
 Folgende Einstellungen sind für den entsp. Hauptserver auf Play-Out-Server anzupassen:
 * srb-tools/db_config.py
 * srb-tools/mpd_config.py
+
 Generelle Einstellungen:
 * Intra/Einstellungen/Tool Play-Out Scheduler auf Play-Out-Server
