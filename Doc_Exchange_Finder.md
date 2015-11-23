@@ -1,4 +1,4 @@
-### Vorproduktionen auf Ausstauschplattform suchen
+### Vorproduktionen auf Austauschplattform suchen
 Das Modul exchange_finder.py aktaulisiert jede Stunde eine Tabelle mit den bereitgestellten Audio- und Meta-Dateien der Austauschplattform im Pool Beiträge.
 * Neue Beiträge werden im Logging-System gemeldet
 
