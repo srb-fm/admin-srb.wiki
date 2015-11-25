@@ -1,4 +1,4 @@
-# Server-Linien und Einstllungen
+# Server-Linien und Einstellungen
 ### Allgemein
 Das Play-Out-System besteht aus Haupt-Server, Play-Out-Server und Stream-Server.
 Haupt- und Play-Out-Server sind redundant ausgeführt und arbeiten in der Regel in der jeweiligen "Linie":
