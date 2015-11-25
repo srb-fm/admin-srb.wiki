@@ -22,5 +22,28 @@ Dateiebene via mnt:
 * 8 Play_Out_Rotation
 * 9 Archiv_HF_Infotime
 * 10 Archiv_HF_Sendung
-* 11 /Play_Out_Layout/SRB_Jingles
+* 11 Play_Out_Layout/SRB_Jingles
 * 12 Play_Out_Layout/SRB_Zeitansage
+
+Sammlung b
+
+Dateiebene via home-path:
+* 1 stream_audio_prot
+* 2 media_archiv/HF_Archiv_Protokoll
+* 3 media_produktion/Transfer_Play_Out/mp3gain_check
+* 4 media_produktion/Transfer_Play_Out
+
+Dateiebene via mnt:
+* 5 Data_Produktion/Dropbox
+
+Dateiebene via Webserver:
+* 6 Play_Out_Infotime
+* 7 Play_Out_Sendung
+* 8 Archiv_HF_Infotime
+* 9 Archiv_HF_Sendung
+
+Dateiebene via mnt:
+* 10 Play_Out_Server/Play_Out_Uebernahmen
+
+Dateiebene via Webserver:
+* 11 Play_Out_Uebernahmen
