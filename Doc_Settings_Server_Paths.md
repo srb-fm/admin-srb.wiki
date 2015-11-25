@@ -48,6 +48,7 @@ Dateiebene via mnt:
 Dateiebene via Webserver:
 * 11 Play_Out_Uebernahmen
 
+### Zuweisung im Quellcode
 Pfadzuweisungs-Variable in Intra:
 * $tbl_row_config_A->USER_SP_PARAM_N
 * $tbl_row_config_B->USER_SP_PARAM_N
