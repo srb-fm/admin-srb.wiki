@@ -49,7 +49,7 @@ Dateiebene via Webserver:
 * 11 Play_Out_Uebernahmen
 
 ### Zuweisung im Quellcode
-## Ermittelung von Server A oder B
+#### Ermittelung von Server A oder B
 Entweder durch Prüfung in den Einstellungen:
 * ac.server_active == "A"
 
@@ -58,7 +58,7 @@ Oder durch Prüfung auf welchen Server Tool oder Intra läuft:
 * $tbl_row_config_serv->USER_SP_PARAM_3 == $_SERVER['SERVER_NAME']
 * $tbl_row_config_serv->USER_SP_PARAM_4 == $_SERVER['SERVER_NAME']
 
-## Verwendung Pfade Server A oder B
+#### Verwendung Pfade Server A oder B
 Pfadzuweisungs-Variable in Intra:
 * $tbl_row_config_A->USER_SP_PARAM_N
 * $tbl_row_config_B->USER_SP_PARAM_N
