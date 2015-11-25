@@ -9,13 +9,12 @@ Die Datei-Pfade verweisen teilweise auf die gleichen Ziele, aber aus unterschied
 ### Pfade
 Sammlung a
 Dateiebene via home-path:
-
 * 1 Play_Out_Infotime
 * 2 Play_Out_Sendung
 * 3 Play_Out_Layout
 * 4 Play_Out_Rotation
-Dateiebene via mnt:
 
+Dateiebene via mnt:
 * 5 Play_Out_Infotime
 * 6 Play_Out_Sendung
 * 7 Play_Out_Layout
