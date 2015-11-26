@@ -21,3 +21,9 @@ Der Scheduler arbeitet Zeitabhängig die folgenden Aufgaben ab:
  
  * Bei Verwendung mAirlist werden die Playlisten per Eventsteuerung abgespielt, es sind keine weiteren Anpassungen möglich
 
+
+* Zweite Sendungsstartzeit (üblicherweise 5 Minuten nach der vollen Stunde)
+ * Siehe voelle Stunde
+
+* Dritte Sendungsstartzeit (üblicherweise 30 Minuten nach der vollen Stunde)
+ * Siehe voelle Stunde
