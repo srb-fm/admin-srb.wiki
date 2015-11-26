@@ -6,3 +6,15 @@ Der Play-Out-Scheduler hat die Aufgabe, als Vorproduktion vorgesehene Sendungen 
 Der Scheduler arbeitet Zeitabhängig die folgenden Aufgaben ab:
 * 10 Minuten vor der vollen Stunde
  * Playlist für Musik-Rotation vorbereiten
+* 2 Minuten vor der vollen Stunde
+ * mpd-Datenbank updaten
+* 1 Minute vor der vollen Stunde
+ * mpd/mAirlist-Playlist für volle Stunde erstellen
+* Zur vollen Stunde
+ * Bei Verwendung von mpd: 
+  * Crossfade zurücksetzen 
+  * Ausblenden
+  * Start des nächsten Titels 
+  * Einblenden 
+  * Crossfade wieder auf Voreinstellung
+ * Bei Verwendung mAirlist keine weiteren Anpassungen möglich
