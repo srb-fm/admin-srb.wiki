@@ -27,3 +27,7 @@ Der Scheduler arbeitet Zeitabhängig die folgenden Aufgaben ab:
 
 * Dritte Sendungsstartzeit (üblicherweise 30 Minuten nach der vollen Stunde)
  * Siehe volle Stunde
+
+* 15/ 31 und 45 Minuten nach der vollen Stunde
+ * Magazinbeiträge in Abspielplaylist laden
+
