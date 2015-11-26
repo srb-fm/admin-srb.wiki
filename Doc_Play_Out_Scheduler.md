@@ -12,12 +12,12 @@ Der Scheduler arbeitet Zeitabhängig die folgenden Aufgaben ab:
  * mpd/mAirlist-Playlist für volle Stunde erstellen
 * Zur vollen Stunde
  * Bei Verwendung von mpd: 
-   * Crossfade zurücksetzen 
-   ** Ausblenden
-   * Start des nächsten Titels 
-   * Einblenden 
-   * Crossfade wieder auf Voreinstellung
-   * Zusätzliche Besonderheiten, die nur bei Verwendung mit mpd möglich sind, siehe unten
+    * Crossfade zurücksetzen 
+    * Ausblenden
+    * Start des nächsten Titels 
+    * Einblenden 
+    * Crossfade wieder auf Voreinstellung
+    * Zusätzliche Besonderheiten, die nur bei Verwendung mit mpd möglich sind, siehe unten
  
  * Bei Verwendung mAirlist werden die Playlisten per Eventsteuerung abgespielt, es sind keine weiteren Anpassungen möglich
 
