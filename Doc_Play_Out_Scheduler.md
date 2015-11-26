@@ -5,5 +5,4 @@ Der Play-Out-Scheduler hat die Aufgabe, als Vorproduktion vorgesehene Sendungen 
 ## Grundsätzliche Arbeitsweise
 Der Scheduler arbeitet Zeitabhängig die folgenden Aufgaben ab:
 * 10 Minuten vor der vollen Stunde
-
-** Playlist für Musik-Rotation vorbereiten
+ * Playlist für Musik-Rotation vorbereiten
