@@ -18,5 +18,6 @@ Der Scheduler arbeitet Zeitabhängig die folgenden Aufgaben ab:
    * Einblenden 
    * Crossfade wieder auf Voreinstellung
    * Zusätzliche Besonderheiten, die nur bei Verwendung mit mpd möglich sind, siehe unten
+ 
  * Bei Verwendung mAirlist werden die Playlisten per Eventsteuerung abgespielt, es sind keine weiteren Anpassungen möglich
 
