@@ -13,7 +13,7 @@ Der Scheduler arbeitet Zeitabhängig die folgenden Aufgaben ab:
 * Zur vollen Stunde
  * Bei Verwendung von mpd: 
    * Crossfade zurücksetzen 
-   * Ausblenden
+   ** Ausblenden
    * Start des nächsten Titels 
    * Einblenden 
    * Crossfade wieder auf Voreinstellung
