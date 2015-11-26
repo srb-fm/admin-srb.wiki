@@ -23,7 +23,7 @@ Der Scheduler arbeitet Zeitabhängig die folgenden Aufgaben ab:
 
 
 * Zweite Sendungsstartzeit (üblicherweise 5 Minuten nach der vollen Stunde)
- * Siehe voelle Stunde
+ * Siehe volle Stunde
 
 * Dritte Sendungsstartzeit (üblicherweise 30 Minuten nach der vollen Stunde)
- * Siehe voelle Stunde
+ * Siehe volle Stunde
