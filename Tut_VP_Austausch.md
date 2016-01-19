@@ -1,2 +1,19 @@
 ### Vorproduktionen zum Programmausstausch bereitstellen und von extern übernehmen
-Dieses Tutorial beschreibt die sporadische Bereitstellung von Beiträgen und Sendungen für andere Sender, sowie die Übernahme solcher von der Austauschplattform der Thüringer Bürgerradios.
+Dieses Tutorial beschreibt die sporadische Bereitstellung von Beiträgen und Sendungen für andere Sender, sowie die Übernahme solcher von der Austauschplattform der Thüringer Bürgerradios. (Die regelmäßige Bereitstellung von wiederkehrenden Sendungen ist nicht Gegenstand dieser Erläuterung) Die Tools der Automation sind in Doc_extern_VP beschrieben.
+
+## Allgemein
+Die Bereitstellung eines Beitrages oder einer Sendung setzt voraus, dass diese bereits in der Sendeverwaltung gebucht wurde (Sendeanmeldung).
+
+## Bereitstellung
+Für die sporadische Bereitstellung muß lediglich eine Einstellung in der Sendeanmeldung vorgenommen werden. Es wird das Merkmal "VP-Out" mit einem "Häckchen" auf wahr gesetzt!
+
+
+## Übernahme von der Austauschplattform
+Stellt ein anderer Sender einen Beitrag oder eine Sendung zur Verfügung, so meldet dies das Info-System von admin-SRB.
+
+## Informieren, Vorhören und Übernehmen
+Zu jeder bereitgestellten Sendung sollte eine Text-Datei mit Meta-Informationen mitgeliefert werden. (Bei der Bereitstellung durch admin-SRB wird diese Datei automatisch generiert und hochgeladen) Durch einfachen Klick werden diese Informationen in der Sendeverwaltung von admin-SRB angezeigt.
+
+Durch Klick auf die Audio-Datei wird diese zum Vorhören heruntergeladen. 
+
+Anschießend kann die Datei, wie jeder andere Sendebeitrag ins Sendesystem, eingepflegt werden.
