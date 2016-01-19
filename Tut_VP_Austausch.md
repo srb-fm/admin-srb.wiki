@@ -28,4 +28,4 @@ Durch Klick auf die Audio-Datei wird diese zum Vorhören heruntergeladen.
 
 [[img/admin-srb-tut-vp-in-3.png]]
 
-Anschießend kann die Datei, wie jeder andere Sendebeitrag ins Sendesystem, eingepflegt werden.
+Anschließend kann die Datei, wie jeder andere Sendebeitrag ins Sendesystem, eingepflegt werden.
