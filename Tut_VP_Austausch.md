@@ -16,7 +16,7 @@ Eine Liste der bereitgestellten Beiträge ist nach Sendern geordnet über die Se
 
 [[img/admin-srb-tut-vp-in-1.png]]
 
-Stellt ein anderer Sender einen Beitrag oder eine Sendung zur Verfügung, so meldet dies außerdem das Info-System von admin-SRB automatisch.
+Stellt ein anderer Sender einen Beitrag oder eine Sendung zur Verfügung, so meldet dies außerdem das Info-System von admin-SRB automatisch, ebenso die erfolgreiche Bereitstellung der eigenen Beiträge.
 
 [[img/admin-srb-tut-vp-in-4.png]]
 
