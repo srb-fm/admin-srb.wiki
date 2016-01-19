@@ -1,0 +1,2 @@
+### Vorproduktionen zum Programmausstausch bereitstellen und von extern übernehmen
+Dieses Tutorial beschreibt die sporadische Bereitstellung von Beiträgen und Sendungen für andere Sender, sowie die Übernahme solcher von der Austauschplattform der Thüringer Bürgerradios.
