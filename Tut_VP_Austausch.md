@@ -6,6 +6,7 @@ Die Bereitstellung eines Beitrages oder einer Sendung setzt voraus, dass diese b
 
 ## Bereitstellung
 Für die sporadische Bereitstellung muß lediglich eine Einstellung in der Sendeanmeldung vorgenommen werden. Es wird das Merkmal "VP-Out" mit einem "Häckchen" auf wahr gesetzt!
+[[img/admin-srb-tut-vp-out-1.png]]
 
 
 ## Übernahme von der Austauschplattform
