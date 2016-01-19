@@ -11,12 +11,18 @@ Für die sporadische Bereitstellung muß lediglich eine Einstellung in der Sende
 
 
 ## Übernahme von der Austauschplattform
-Stellt ein anderer Sender einen Beitrag oder eine Sendung zur Verfügung, so meldet dies das Info-System von admin-SRB.
+Eine Liste der bereitgestellten Beiträge ist nach Sendern geordnet über die Sendeverwaltung aufrufbar.
 
-[[img/admin-srb-tut-vp-in-1.png]]
+[[img/admin-srb-tut-vp-out-1.png]]
+
+Stellt ein anderer Sender einen Beitrag oder eine Sendung zur Verfügung, so meldet dies außerdem das Info-System von admin-SRB automatisch.
+
+[[img/admin-srb-tut-vp-in-4.png]]
 
 ## Informieren, Vorhören und Übernehmen
 Zu jeder bereitgestellten Sendung sollte eine Text-Datei mit Meta-Informationen mitgeliefert werden. (Bei der Bereitstellung durch admin-SRB wird diese Datei automatisch generiert und hochgeladen) Durch einfachen Klick werden diese Informationen in der Sendeverwaltung von admin-SRB angezeigt.
+
+[[img/admin-srb-tut-vp-out-1.png]]
 
 Durch Klick auf die Audio-Datei wird diese zum Vorhören heruntergeladen. 
 
