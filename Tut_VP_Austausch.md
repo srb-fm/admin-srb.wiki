@@ -9,7 +9,7 @@ Für die sporadische Bereitstellung muß lediglich eine Einstellung in der Sende
 
 [[img/admin-srb-tut-vp-out-1.png]]
 
-In Hintergrund sorgt die Automation für das Hochladen der Audio-Datei, das Anpassen von Dateinamen, die Generierung der Meta-Daten und eventuelle Einbindung von vorhanden Sendemanuskripten.
+In Hintergrund sorgt die Automation nun für das Hochladen der Audio-Datei, das Anpassen von Dateinamen, die Generierung der Meta-Daten und eventuelle Einbindung von vorhanden Sendemanuskripten.
 
 ## Übernahme von der Austauschplattform
 Eine Liste der bereitgestellten Beiträge ist nach Sendern geordnet über die Sendeverwaltung aufrufbar.
