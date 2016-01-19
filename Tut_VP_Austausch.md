@@ -21,7 +21,7 @@ Stellt ein anderer Sender einen Beitrag oder eine Sendung zur Verfügung, so mel
 [[img/admin-srb-tut-vp-in-4.png]]
 
 ## Informieren, Vorhören und Übernehmen
-Zu jeder bereitgestellten Sendung sollte eine Text-Datei mit Meta-Informationen mitgeliefert werden. (Bei der Bereitstellung durch admin-SRB wird diese Datei automatisch generiert und hochgeladen) Durch einfachen Klick werden diese Informationen in der Sendeverwaltung von admin-SRB angezeigt.
+Zu jeder bereitgestellten Sendung sollte eine Text-Datei mit Meta-Informationen mitgeliefert werden. (Bei der Bereitstellung durch admin-SRB wird diese Datei automatisch generiert und hochgeladen) Durch einen Klick werden diese Informationen in der Sendeverwaltung von admin-SRB angezeigt.
 
 [[img/admin-srb-tut-vp-in-2.png]]
 
