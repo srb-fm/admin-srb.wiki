@@ -1,5 +1,5 @@
 ### Vorproduktionen zum Programmausstausch bereitstellen und von extern übernehmen
-Dieses Tutorial beschreibt die sporadische Bereitstellung von Beiträgen und Sendungen für andere Sender, sowie die Übernahme solcher von der Austauschplattform der Thüringer Bürgerradios. (Die regelmäßige Bereitstellung von wiederkehrenden Sendungen ist nicht Gegenstand dieser Erläuterung) Die Tools der Automation sind in Doc_extern_VP beschrieben.
+Dieses Tutorial beschreibt die sporadische Bereitstellung von Beiträgen und Sendungen für andere Sender, sowie die Übernahme solcher von der Austauschplattform der Thüringer Bürgerradios. (Die regelmäßige Bereitstellung von wiederkehrenden Sendungen ist nicht Gegenstand dieser Erläuterung) Die Tools der Automation sind in [Doc_extern_VP](Doc_extern_VP) beschrieben.
 
 ## Allgemein
 Die Bereitstellung eines Beitrages oder einer Sendung setzt voraus, dass diese bereits in der Sendeverwaltung gebucht wurde (Sendeanmeldung).
