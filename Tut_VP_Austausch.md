@@ -6,11 +6,14 @@ Die Bereitstellung eines Beitrages oder einer Sendung setzt voraus, dass diese b
 
 ## Bereitstellung
 Für die sporadische Bereitstellung muß lediglich eine Einstellung in der Sendeanmeldung vorgenommen werden. Es wird das Merkmal "VP-Out" mit einem "Häckchen" auf wahr gesetzt!
+
 [[img/admin-srb-tut-vp-out-1.png]]
 
 
 ## Übernahme von der Austauschplattform
 Stellt ein anderer Sender einen Beitrag oder eine Sendung zur Verfügung, so meldet dies das Info-System von admin-SRB.
+
+[[img/admin-srb-tut-vp-in-1.png]]
 
 ## Informieren, Vorhören und Übernehmen
 Zu jeder bereitgestellten Sendung sollte eine Text-Datei mit Meta-Informationen mitgeliefert werden. (Bei der Bereitstellung durch admin-SRB wird diese Datei automatisch generiert und hochgeladen) Durch einfachen Klick werden diese Informationen in der Sendeverwaltung von admin-SRB angezeigt.
