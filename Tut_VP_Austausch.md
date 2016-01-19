@@ -7,13 +7,26 @@ Die Bereitstellung eines Beitrages oder einer Sendung setzt voraus, dass diese b
 ## Bereitstellung
 Für die sporadische Bereitstellung muß lediglich eine Einstellung in der Sendeanmeldung vorgenommen werden. Es wird das Merkmal "VP-Out" mit einem "Häckchen" auf wahr gesetzt!
 
+[[img/admin-srb-tut-vp-out-1.png]]
+
+In Hintergrund sorgt die Automation nun für das Hochladen der Audio-Datei, das Anpassen von Dateinamen, die Generierung der Meta-Daten und eventuelle Einbindung von vorhanden Sendemanuskripten.
 
 ## Übernahme von der Austauschplattform
-Stellt ein anderer Sender einen Beitrag oder eine Sendung zur Verfügung, so meldet dies das Info-System von admin-SRB.
+Eine Liste der bereitgestellten Beiträge ist nach Sendern geordnet über die Sendeverwaltung aufrufbar.
+
+[[img/admin-srb-tut-vp-in-1.png]]
+
+Stellt ein anderer Sender einen Beitrag oder eine Sendung zur Verfügung, so meldet dies außerdem das Info-System von admin-SRB automatisch, ebenso die erfolgreiche Bereitstellung der eigenen Beiträge.
+
+[[img/admin-srb-tut-vp-in-4.png]]
 
 ## Informieren, Vorhören und Übernehmen
-Zu jeder bereitgestellten Sendung sollte eine Text-Datei mit Meta-Informationen mitgeliefert werden. (Bei der Bereitstellung durch admin-SRB wird diese Datei automatisch generiert und hochgeladen) Durch einfachen Klick werden diese Informationen in der Sendeverwaltung von admin-SRB angezeigt.
+Zu jeder bereitgestellten Sendung sollte eine Text-Datei mit Meta-Informationen mitgeliefert werden. (Bei der Bereitstellung durch admin-SRB wird diese Datei automatisch generiert und hochgeladen) Durch einen Klick werden diese Informationen in der Sendeverwaltung von admin-SRB angezeigt.
+
+[[img/admin-srb-tut-vp-in-2.png]]
 
 Durch Klick auf die Audio-Datei wird diese zum Vorhören heruntergeladen. 
 
-Anschießend kann die Datei, wie jeder andere Sendebeitrag ins Sendesystem, eingepflegt werden.
+[[img/admin-srb-tut-vp-in-3.png]]
+
+Anschließend kann die Datei, wie jeder andere Sendebeitrag, in das Sendesystem eingepflegt werden.
