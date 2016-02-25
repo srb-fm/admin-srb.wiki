@@ -1,12 +1,13 @@
 ### Sendequellen schalten bez. blenden
 
 ## Allgemein
-Die Module audio_switch_controller und audio_switch_timer steuern einen Audio-Switch via serielle Schnittstelle, der den entspr. Audio-Eingang mit dem Ausgang verbindet und so das entsp. Signal auf Sendung gibt. Aus dem Tutorial [Tut_Sendequellen] wird ersichtlich wo Einstellungen vorzunehmen sind.
+Die Module audio_switch_controller und audio_switch_timer steuern einen Audio-Switch via serielle Schnittstelle, der den entspr. Audio-Eingang mit dem Ausgang verbindet und so das entspr. Signal auf Sendung gibt. Aus dem Tutorial [Tut_Sendequellen] wird ersichtlich wo Einstellungen vorzunehmen sind.
 
 ## Module
 Die Unterschiede der beiden Module liegen in ihrer Anwendung.
  * Der Controller ist für manuelles schalten und Abfrage des Status gedacht. Er wird auf der Kommandozeile bedient
  * Der Timer erledigt die Schaltbefehle entsprechend der Daten, die von der Automation bereitgestellt werden
+
 Beide Module müssen auf dem Server ausgeführt werden, der per serieller Schnittstelle mit dem Audio-Switch verbunden ist.
 
 ## Controller
