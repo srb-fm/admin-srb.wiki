@@ -17,9 +17,11 @@ Die erfolgte Umschaltung bzw. Blende der Sendequelle wird im Info-System der Sen
 ## Manuelle Statusabfrage, Korrektur bzw. Schaltung
 Über das Intranet kann die OnAir-Schaltung der Studios bzw. des Play-Out-Servers auch manuell erfolgen. Z.B. wenn es zu einem Fehler bei der Sendeanmeldung oder kurzfristigen Änderungen kam. Auf dieser Seite bedeuten die Kontrollschalter.
 * Status: Statusabfrage
+* AudioIN: Welche Quelle ist OnAir
 * Level n: Pegelabfrage
 * Pusch n: Sendequelle n hart aufschalten
 * Fade n: Sendequelle n einblenden
+
 [[img/admin-srb-tut-s-quelle-3.png]]
 
 
