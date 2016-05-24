@@ -27,6 +27,7 @@ am Morgen jedes Arbeitswochentages die aktuellen Daten haben.
 Zur Liveschaltung wäre folgendes nötig:
 
 * Intra/Einstellungen/Server aktiv ändern auf: B/B/A 
+* Intra/Einstellungen/Musik-Rotation Play-Out-Server Param 1: Pfad zu Rotation Server B ändern
 * Play-Out-Server-B starten
 * Falls die Playlist leer ist, manuell einige Songs zufügen
 * Sende-Audioausgänge auf Play-Out-Server-B umstecken
