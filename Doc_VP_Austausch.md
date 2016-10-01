@@ -1,10 +1,10 @@
 ### Vorproduktionen zum Programmausstausch bereitstellen
-Die Module beamer_vp und beamer_vp_periodisch stellen Vorproduktionen für den Programmaustausch zur Verfügung.
+Die Module beamer_vp und beamer_vp_periodisch stellen Vorproduktionen für den Programmaustausch auf einem externen Server zur Verfügung.
 Die Unterschiede der beiden Module bziehen sich auf
  * Sporadisch bereitgestellte Beiträge und Sendungen und
  * Regelmäßig bereitgestellte Sendungen
 
-Dateien, die älter als die in den Einst. hinterlegten Tage sind, werden durch die Module gelöscht.
+Dateien, die älter als die in den Einst. hinterlegten Tage sind, werden durch die Module gelöscht auf dem externen Server.
 
 ## Sporadische Bereitstellung
 Dies erfolgt über das Setzen des Hakens "VP-Out" in der Sendeanmeldung der betreffenden Sendung. Für alle diese Dateien gilt ein Verzeichnis in der Cloud, z.B. Dropboxordner oder auf einem ftp-Server (Einzustellen über Admin-Einstellungen: Tool VP extern zur Verfügung stellen, Beiträge)
