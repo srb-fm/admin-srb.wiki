@@ -126,7 +126,7 @@ Put this directive in the virtualhost section of this two files:
                 Require all granted
         </Directory>
 
-Create or order a SSL certifikate to make intranet access secure. Config it in
+Create or order a SSL certifikate to make intranet access secure. Config it in:
 
     /etc/apache2/sites-available/default-ssl.conf    
 
@@ -135,3 +135,9 @@ Enable the changes:
     sudo a2ensite 000-default.conf
     sudo a2ensite default-ssl.conf
     sudo service apache2 restart
+
+### Config crontabs
+To run the tools, it's necessary to execute the most scripts on a fix time. You have the user crontab an the root crontab. The common tolls are runnig from the user crontab. To edit type:
+
+    crontab -e
+and put the entrys from [/stuff/crontab_entrys.template](https://github.com/srb-fm/admin-srb/blob/develop/stuff/crontab_entrys.template) 
