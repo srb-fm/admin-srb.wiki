@@ -45,7 +45,12 @@ and run:
     admin-srb/install/./01_install_srb_server_packages_from_ubuntu_16.sh
     admin-srb/install/./02_install_srb_server_firebird_from_ubuntu_16.sh    
 
-### Firebird config
+### Firebird sql-server config
+You can create a empty database or restore a backup from an existing admin-srb. If you plan to restore a database, copy the database backupfile in 
+
+    ~/srb-backup-firebird
+and take the filename without the extension for the following step.
+
 To config the firebird sql server,
 run:
 
