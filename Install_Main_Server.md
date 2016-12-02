@@ -18,7 +18,8 @@ For example:
 then: 
 
     sudo /etc/init.d/networking restart
-or 
+or
+
     sudo reboot    
 
 ### Load installscript
