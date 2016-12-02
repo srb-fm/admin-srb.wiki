@@ -46,3 +46,37 @@ and run:
     admin-srb/install/./02_install_srb_server_firebird_from_ubuntu_16.sh    
 
 ### Firebird config
+Run:
+
+    admin-srb/install/./03_config_firebird.sh    
+
+### Data storage
+If you storage media data on separate harddisks, now mount this disks. 
+It's recommended to make an array with two disks to have a mirror of your data.
+
+Make the mountpoint:
+
+    sudo mkdir /mnt/data_server    
+
+Edit the fstab to mount your disk or raid:
+
+    sudo nano /etc/fstab    
+
+Mount with:
+
+    sudo mount -a    
+
+### Data access via samba
+To access Data you have to configure samba now.
+* Users (System an Samba)
+* Directories 
+* Credentials
+
+### Config media paths
+To make data paths and set permissions,
+run:
+    admin-srb/install/./04_config_paths.sh    
+
+
+
+    
