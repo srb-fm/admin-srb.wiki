@@ -1,5 +1,5 @@
 ## Requirement
-up to date ubuntu server installation with 
+Up to date ubuntu server (currently 16.04) installation with: 
 * LAMP
 * OpenSSH
 * Samba
