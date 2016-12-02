@@ -16,6 +16,7 @@ For example:
     dns-nameservers 192.168.2.1    
 
 then: 
+
     sudo /etc/init.d/networking restart
 or 
     sudo reboot    
