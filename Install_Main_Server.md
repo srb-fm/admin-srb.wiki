@@ -72,6 +72,7 @@ To access Data you have to configure samba now.
 * Users (System an Samba)
 * Directories 
 * Credentials
+
 It's important to make the path: 
 
     /mnt/data_server/Play_Out_Server    
