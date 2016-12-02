@@ -146,3 +146,6 @@ To run tasks with root permissions, edit:
 
    sudo nano /etc/crontab
 and put in the entrys from [stuff/crontab_sys_entrys.template](https://github.com/srb-fm/admin-srb/blob/develop/stuff/crontab_sys_entrys.template)
+
+### Coffee
+Now you can take a cup of coffee...and wipe away your sweat...
