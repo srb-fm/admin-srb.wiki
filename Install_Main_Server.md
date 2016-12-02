@@ -17,7 +17,7 @@ For example:
 then: 
     sudo /etc/init.d/networking restart
 or 
-    sudo reboot
+    sudo reboot    
 
 ### Load installscript
     wget https://raw.githubusercontent.com/srb-fm/admin-srb/master/install/00_install_admin_srb_files.sh    
