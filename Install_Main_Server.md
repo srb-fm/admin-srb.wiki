@@ -75,8 +75,52 @@ To access Data you have to configure samba now.
 ### Config media paths
 To make data paths and set permissions,
 run:
+
     admin-srb/install/./04_config_paths.sh    
 
+### Apache config
+To config apache for admin-srb,
+run:
 
+    admin-srb/install/./05_config_apache_from_ubuntu_16.sh
 
-    
+Set the DocumentRoot to:
+
+    /var/www/srb-intra/public_html   
+Therefor, edit this files:
+
+    sudo nano /etc/apache2/sites-available/000-default.conf
+    sudo nano /etc/apache2/sites-available/default-ssl.conf
+
+Put this directive in the virtualhost section of this two files:
+
+    <IfModule dir_module>
+                DirectoryIndex index.shtml
+        </IfModule>
+        <IfModule mime_module>
+                # To parse .shtml files for server-side includes (SSI):
+                # (You will also need to add "Includes" to the "Options" directive.)
+                #
+                AddType text/html .shtml
+                AddOutputFilter INCLUDES .shtml
+       </IfModule>
+
+       <Directory /var/www/srb-intra/public_html/>
+                Options Indexes FollowSymLinks MultiViews Includes
+                AllowOverride All
+                Require all granted
+        </Directory>
+
+        Alias /media_play_out/ "/mnt/data_server/Play_Out_Server/"
+        <Directory "/mnt/data_server/Play_Out_Server/">
+                Options Indexes FollowSymLinks MultiViews Includes
+                AllowOverride All
+                Require all granted
+        </Directory>
+
+        Alias /media_play_out_archiv/ "/mnt/data_server/Play_Out_Archiv/"
+        <Directory "/mnt/data_server/Play_Out_Archiv/">
+                Options Indexes FollowSymLinks MultiViews Includes
+                AllowOverride All
+                Require all granted
+        </Directory>
