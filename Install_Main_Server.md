@@ -6,13 +6,13 @@ up to date ubuntu server installation with
 
 ### IP config
 Set static IP:
-    sudo nano /etc/network/interfaces
+    sudo nano /etc/network/interfaces    
 For example:
-iface eth0 inet static
+    iface eth0 inet static
     address 192.168.2.44
     netmask 255.255.255.0
     gateway 192.168.2.1
-    dns-nameservers 192.168.2.1
+    dns-nameservers 192.168.2.1    
 
 then: 
     sudo /etc/init.d/networking restart
@@ -22,4 +22,6 @@ or
 ### Load installscript
     wget https://raw.githubusercontent.com/srb-fm/admin-srb/master/install/00_install_admin_srb_files.sh    
 Make it executable:
-
+    sudo chmod u+x 00_install_admin_srb_files.sh    
+Run it:
+    ./00_install_admin_srb_files.sh    
