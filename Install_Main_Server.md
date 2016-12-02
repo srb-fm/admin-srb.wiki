@@ -140,4 +140,9 @@ Enable the changes:
 To run the tools, it's necessary to execute the most scripts on a fix time. You have the user crontab an the root crontab. The common tolls are runnig from the user crontab. To edit type:
 
     crontab -e
-and put the entrys from [/stuff/crontab_entrys.template](https://github.com/srb-fm/admin-srb/blob/develop/stuff/crontab_entrys.template) 
+and put in the entrys from [/stuff/crontab_entrys.template](https://github.com/srb-fm/admin-srb/blob/develop/stuff/crontab_entrys.template) 
+
+To run tasks with root permissions, edit:
+
+   sudo nano /etc/crontab
+and put in the entrys from [stuff/crontab_sys_entrys.template](https://github.com/srb-fm/admin-srb/blob/develop/stuff/crontab_sys_entrys.template)
