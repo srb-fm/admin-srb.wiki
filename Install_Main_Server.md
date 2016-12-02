@@ -46,7 +46,8 @@ and run:
     admin-srb/install/./02_install_srb_server_firebird_from_ubuntu_16.sh    
 
 ### Firebird config
-Run:
+To config the firebird sql server,
+run:
 
     admin-srb/install/./03_config_firebird.sh    
 
@@ -124,3 +125,13 @@ Put this directive in the virtualhost section of this two files:
                 AllowOverride All
                 Require all granted
         </Directory>
+
+Create or order a SSL certifikate to make intranet access secure. Config it in
+
+    /etc/apache2/sites-available/default-ssl.conf    
+
+Enable the changes:
+
+    sudo a2ensite 000-default.conf
+    sudo a2ensite default-ssl.conf
+    sudo service apache2 restart
