@@ -72,6 +72,12 @@ To access Data you have to configure samba now.
 * Users (System an Samba)
 * Directories 
 * Credentials
+It's important to make the path: 
+
+    /mnt/data_server/Play_Out_Server
+for admin-srb via samba share over the fstab additionally available in:
+
+    ~/srb-net/play_out_server
 
 ### Config media paths
 To make data paths and set permissions,
