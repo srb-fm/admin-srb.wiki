@@ -27,8 +27,11 @@ or
 ### Load installscript
     wget https://raw.githubusercontent.com/srb-fm/admin-srb/master/install/00_install_admin_srb_files.sh    
 Make it executable:
+
     sudo chmod u+x 00_install_admin_srb_files.sh    
 Run it:
+
     ./00_install_admin_srb_files.sh    
 After that, delete the file:
+
     rm 00_install_admin_srb_files.sh    
