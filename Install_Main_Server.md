@@ -35,3 +35,14 @@ Run it:
 After that, delete the file:
 
     rm 00_install_admin_srb_files.sh    
+
+### Install packages
+Make it executable:
+
+    sudo chmod u+x admin-srb/install/*.sh    
+and run:
+
+    admin-srb/install/./01_install_srb_server_packages_from_ubuntu_16.sh
+    admin-srb/install/./02_install_srb_server_firebird_from_ubuntu_16.sh    
+
+### Firebird config
