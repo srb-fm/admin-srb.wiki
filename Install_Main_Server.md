@@ -7,6 +7,7 @@ up to date ubuntu server installation with
 ### IP config
 Set static IP:
     sudo nano /etc/network/interfaces    
+
 For example:
     iface eth0 inet static
     address 192.168.2.44
