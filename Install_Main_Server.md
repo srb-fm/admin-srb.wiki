@@ -84,6 +84,7 @@ To access Data you have to configure samba now.
 * Directories 
 * Credentials
 
+**Users**
 First, you have to add the necessary users to the system!
 
 You can check the system users with:
@@ -98,8 +99,24 @@ Add the user to the group users:
 
     sudo usermod -aG users myusername
 
+Add the user as samba user and be sure to type in the correct passwords:
+
+    sudo smbpasswd -a myusername
+
+You can check existing samba users with:
+
+    sudo pdbedit -L
+
+**Samba config**
+Edit the config file:
+* Edit the workgroup name
+* Set security to "user"
+* Deactivate guest access (;   usershare allow guests = yes)
+
+    sudo nano /etc/samba/smb.conf
 
 
+**Directorys**
 It's important to make the path: 
 
     /mnt/data_server/Play_Out_Server    
