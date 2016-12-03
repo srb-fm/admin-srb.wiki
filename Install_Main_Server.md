@@ -85,6 +85,7 @@ To access Data you have to configure samba now.
 * Credentials
 
 **Users**
+
 First, you have to add the necessary users to the system!
 
 You can check the system users with:
@@ -108,21 +109,46 @@ You can check existing samba users with:
     sudo pdbedit -L
 
 **Samba config**
+
 Edit the config file:
 * Edit the workgroup name
-* Set security to "user"
-* Deactivate guest access (;   usershare allow guests = yes)
+* Set security to "user" (add security = user in the Authentication section)
+* Deactivate guest access (comment out with ;   usershare allow guests = yes)
 
     sudo nano /etc/samba/smb.conf
 
+* Add the share definitions:
+
+    [Play_Out_Server_x]
+        comment = Play-Out-Server x
+        path = /mnt/data_server/Play_Out_Server
+        valid users = admin-srb                                                                     
+        force user = admin-srb   
+        read only = No
+        force create mode = 0660
+        force directory mode = 0660
+
+    [Play_Out_Archiv_x]
+        comment = Play-Out-Archiv x
+        path = /mnt/data_server/Play_Out_Archiv
+        valid users = admin-srb                                                                  
+        force user = admin-srb   
+        read only = No
+        force create mode = 0660
+        force directory mode = 0660
 
 **Directorys**
+
 It's important to make the path: 
 
     /mnt/data_server/Play_Out_Server    
 for admin-srb via samba share over the fstab additionally available in:
 
     ~/srb-net/play_out_server    
+
+Add the shares to the samba config:
+
+    
 
 ### Config media paths
 To make data paths and set permissions,
