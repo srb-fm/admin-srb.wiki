@@ -118,13 +118,12 @@ You can check existing samba users with:
 **Samba config**
 
 Edit the config file:
-* Edit the workgroup name
-* Set security to "user" (add security = user in the Authentication section)
-* Deactivate guest access (comment out with ;   usershare allow guests = yes)
-
 
     sudo nano /etc/samba/smb.conf    
 
+* Edit the workgroup name
+* Set security to "user" (add security = user in the Authentication section)
+* Deactivate guest access (comment out with ;   usershare allow guests = yes)
 * Add the share definitions:
 
 
