@@ -3,6 +3,9 @@ In a normal setup, the system consist of three servers:
 * Main Server
 * Play-Out-Server
 * Stream and Record Server
+Note: 
+
+For exchange media with other studios, producers or radio stations, we use dropbox. But the install of a headless dropbox is not part of this instructions. See [Dropbox headless installation](https://www.dropbox.com/de/install-linux)
 
 ## Requirement
 Up to date ubuntu server (currently 16.04) installation with: 
