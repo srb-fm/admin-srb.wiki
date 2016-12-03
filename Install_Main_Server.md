@@ -178,6 +178,10 @@ and add:
 
 Don't forget the .smbcredentials file for authentication for this directory and edit IP, share name and home directory in the fstab mount string!
 
+To activate the mounted Play_Out_Server_x, type:
+
+    sudo mount -a
+
 ### Apache config
 To config apache for admin-srb,
 run:
