@@ -123,7 +123,7 @@ Edit the config file:
 * Edit the workgroup name
 * Set security to "user" (add security = user in the Authentication section)
 * Deactivate guest access (comment out with ;   usershare allow guests = yes)
-* Add the share definitions:
+Add the share definitions:
 
     [Play_Out_Server_x]
         comment = Play-Out-Server x
