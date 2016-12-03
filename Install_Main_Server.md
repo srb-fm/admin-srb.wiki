@@ -115,7 +115,7 @@ Edit the config file:
 * Set security to "user" (add security = user in the Authentication section)
 * Deactivate guest access (comment out with ;   usershare allow guests = yes)
 
-    sudo nano /etc/samba/smb.conf
+    sudo nano /etc/samba/smb.conf    
 
 * Add the share definitions:
 
@@ -135,7 +135,7 @@ Edit the config file:
         force user = admin-srb   
         read only = No
         force create mode = 0660
-        force directory mode = 0660
+        force directory mode = 0660    
 
 **Directorys**
 
