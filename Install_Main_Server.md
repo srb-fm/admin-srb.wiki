@@ -166,6 +166,11 @@ You can test your samba config with
 
     testparm -v
 
+To activate it, type:
+
+    sudo service smbd stop 
+    sudo service smbd start
+
 ### Apache config
 To config apache for admin-srb,
 run:
