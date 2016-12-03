@@ -162,6 +162,10 @@ for admin-srb via samba share over the fstab additionally available in:
 
 Don't forget the .smbcredentials file for autentication on this directory!
 
+You can test your samba config with
+
+    testparm -v
+
 ### Apache config
 To config apache for admin-srb,
 run:
