@@ -126,7 +126,6 @@ Edit the config file:
 * Deactivate guest access (comment out with ;   usershare allow guests = yes)
 * Add the share definitions:
 
-
     [Play_Out_Server_x]
         comment = Play-Out-Server x
         path = /mnt/data_server/Play_Out_Server
