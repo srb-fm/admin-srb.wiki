@@ -240,7 +240,11 @@ Enable the changes:
     sudo service apache2 restart
 
 ### Config crontabs
-To run the tools, it's necessary to execute the most scripts on a fix time. You have the user crontab an the root crontab. The common tolls are runnig from the user crontab. To edit type:
+To run the tools, it's necessary to execute the most scripts on a fix time. You have the 
+* user crontab an the 
+* root crontab. 
+
+The most tools are running from the user crontab. To edit type:
 
     crontab -e
 and put in the entrys from [/stuff/crontab_entrys.template](https://github.com/srb-fm/admin-srb/blob/develop/stuff/crontab_entrys.template) 
@@ -250,5 +254,6 @@ To run tasks with root permissions, edit:
    sudo nano /etc/crontab
 and put in the entrys from [stuff/crontab_sys_entrys.template](https://github.com/srb-fm/admin-srb/blob/develop/stuff/crontab_sys_entrys.template)
 
+In booth tasks make sure to edit the home path to the scripts!
 ### Coffee
 Now you can take a cup of coffee...and wipe away your sweat...
