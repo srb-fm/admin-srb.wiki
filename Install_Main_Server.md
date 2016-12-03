@@ -121,12 +121,19 @@ Edit the config file:
 
     sudo nano /etc/samba/smb.conf    
 
-* Edit the workgroup name
-* Set security to "user" (add security = user in the Authentication section)
-Deactivate guest access (comment out with ;   usershare allow guests = yes)
+Edit the workgroup name, for example
+
+       workgroup = SRB-Net
+
+Set security to "user", add in the Authentication section:
+
+    security = user
+
+Deactivate guest access (comment out with ;):
+
+    ;   usershare allow guests = yes
+
 Add the share definitions:
-
-
 
     [Play_Out_Server_x]
         comment = Play-Out-Server x
