@@ -160,6 +160,8 @@ for admin-srb via samba share over the fstab additionally available in:
 
     ~/srb-net/play_out_server    
 
+Don't forget the .smbcredentials file for autentication on this directory!
+
 ### Apache config
 To config apache for admin-srb,
 run:
