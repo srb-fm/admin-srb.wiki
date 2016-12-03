@@ -256,6 +256,7 @@ and put in the entrys from [stuff/crontab_sys_entrys.template](https://github.co
 
 In booth crontabs edit the home path to the scripts!
 All entries are deactivated with a trailing #. To activate it, remove each # step bey step with checking the correspondent tool.
+
 **Important!**
 
 **Make sure not activate the wrong tasks for syncing data and media!!! A wrong setting can result in lost of data and media!**
