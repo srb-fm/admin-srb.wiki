@@ -78,6 +78,13 @@ Mount with:
 
     sudo mount -a    
 
+
+### Config media paths
+To make data paths and set permissions,
+run:
+
+    admin-srb/install/./04_config_paths.sh    
+
 ### Data access via samba
 To access Data you have to configure samba now.
 * Users (System an Samba)
@@ -115,9 +122,11 @@ Edit the config file:
 * Set security to "user" (add security = user in the Authentication section)
 * Deactivate guest access (comment out with ;   usershare allow guests = yes)
 
+
     sudo nano /etc/samba/smb.conf    
 
 * Add the share definitions:
+
 
     [Play_Out_Server_x]
         comment = Play-Out-Server x
@@ -137,6 +146,7 @@ Edit the config file:
         force create mode = 0660
         force directory mode = 0660    
 
+
 **Directorys**
 
 It's important to make the path: 
@@ -145,16 +155,6 @@ It's important to make the path:
 for admin-srb via samba share over the fstab additionally available in:
 
     ~/srb-net/play_out_server    
-
-Add the shares to the samba config:
-
-    
-
-### Config media paths
-To make data paths and set permissions,
-run:
-
-    admin-srb/install/./04_config_paths.sh    
 
 ### Apache config
 To config apache for admin-srb,
