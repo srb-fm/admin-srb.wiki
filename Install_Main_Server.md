@@ -153,15 +153,6 @@ Add the share definitions:
         force create mode = 0660
         force directory mode = 0660    
 
-It's important to make the path: 
-
-    /mnt/data_server/Play_Out_Server    
-for admin-srb via samba share over the fstab additionally available in:
-
-    ~/srb-net/play_out_server    
-
-Don't forget the .smbcredentials file for autentication on this directory!
-
 You can test your samba config with
 
     testparm -v
@@ -170,6 +161,22 @@ To activate it, type:
 
     sudo service smbd stop 
     sudo service smbd start
+
+It's important to make the path: 
+
+    /mnt/data_server/Play_Out_Server    
+for admin-srb via samba share over the fstab additionally available in:
+
+    ~/srb-net/play_out_server    
+
+To do this, edit:
+
+    sudo nano /etc/fstab
+and add:
+
+    //192.168.66.44/Play_Out_Server_x /home/admin-srb/srb-net/play_out_server cifs credentials=/home/admin-srb/.smbcredentials,uid=1000,gid=1000,file_mode=0644,dir_mode=0755,nobrl 0 0
+
+Don't forget the .smbcredentials file for autentication on this directory and edit IP and home directory in the fstb mount string!
 
 ### Apache config
 To config apache for admin-srb,
