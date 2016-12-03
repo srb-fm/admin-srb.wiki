@@ -153,9 +153,6 @@ Add the share definitions:
         force create mode = 0660
         force directory mode = 0660    
 
-
-**Directorys**
-
 It's important to make the path: 
 
     /mnt/data_server/Play_Out_Server    
