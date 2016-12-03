@@ -255,6 +255,9 @@ To run tasks with root permissions, edit:
 and put in the entrys from [stuff/crontab_sys_entrys.template](https://github.com/srb-fm/admin-srb/blob/develop/stuff/crontab_sys_entrys.template)
 
 In booth tasks make sure to edit the home path to the scripts!
+All entries are deactivated with a trailing #. To activate it, remove each # step bey step with checking the correspondent tool.
+**Important!**
+Make sure not activate the wrong tasks for syncing data and media!!!
 
 ### Coffee
 Now you can take a cup of coffee...and wipe away your sweat...
