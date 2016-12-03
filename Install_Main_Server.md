@@ -1,3 +1,9 @@
+### Preliminary remarks
+In a normal setup, the system consist of three servers:
+* Main Server
+* Play-Out-Server
+* Stream and Record Server
+
 ## Requirement
 Up to date ubuntu server (currently 16.04) installation with: 
 * LAMP
@@ -77,6 +83,22 @@ To access Data you have to configure samba now.
 * Users (System an Samba)
 * Directories 
 * Credentials
+
+First, you have to add the necessary users to the system!
+
+You can check the system users with:
+
+    cut -d: -f1 /etc/passwd
+
+Add the users of the another admin-srb servers and maintanance users to the system:
+
+    sudo adduser myusername --no-create-home
+
+Add the user to the group users:
+
+    sudo usermod -aG users myusername
+
+
 
 It's important to make the path: 
 
