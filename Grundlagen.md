@@ -6,4 +6,4 @@ Auch Einstellungen, Ablauf und Fehlerkontrolle erfolgen über das Web-Frontend. 
 Zur Kontrolle steht ein umfangreiches Logging- und Reportingsystem zur Verfügung, dass auch "außer Haus" per Webzugang/ Smartphone gecheckt werden kann.
 
 ## Play-Out
-Zur Ausspielung kommt beim Autor [mpd](https://www.musicpd.org/) zum Einsatz. Es ist auch ein Betrieb mit mAirlist. Allerdings bietet mpd einige  [Vorteile](DOC_Vorteile_mpd) gegenüber mAirlist.
+Zur Ausspielung kommt beim Autor [mpd](https://www.musicpd.org/) zum Einsatz. Es ist auch ein Betrieb mit mAirlist möglich. Allerdings bietet mpd einige wesentliche [Vorteile](DOC_Vorteile_mpd) gegenüber mAirlist.
