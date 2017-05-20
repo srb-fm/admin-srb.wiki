@@ -4,7 +4,7 @@
 * Bei Stream-Übernahmen über mehrere Stunden wird der Stream nicht unterbrochen
 * Bei Überhang von wenigen Sekunden eines gerade gespielten Titels zur vollen Stunde wird der Titel nicht vorzeitig ausgeblendet
 * Keine abgehackten Reste der vorhergehenden Sendung bei automatischen Livemitschnitten für Wiederholungen
-* Dynamische Überblendungen, die z.B. zur vollen Stunde (Infotime) oder beim Beginn von VP'sanders eingestellt werden als bei der Aufeinanderfolge von Musiktiteln
+* Dynamische Überblendungen, die z.B. zur vollen Stunde (Infotime) oder beim Beginn von VP's anders eingestellt werden als bei der Aufeinanderfolge von Musiktiteln
 * Regelmäßige automatische Kontrolle des Ausganspegelreglers (Verhinderung von Stille)
 * Bei kurzfristigen Änderungen kein Remotezugriff auf mAirlist-Rechner nötig. Durch mpd-Clients ist die Änderung der Playlist sogar vom Smartphone aus möglich
 * Kurzfristige Verwendung neuer Titel, da mpd-Datenbank stündlich aktualisiert wird
