@@ -35,4 +35,4 @@ Der Scheduler arbeitet Zeitabhängig die folgenden Aufgaben ab:
  * Prüfen ob wirklich abgespielt wird und volle Lautstärke eingestellt
 
 ## Vorteile gegenüber mAirlist
-Siehe [Vorteile](DOC_Vorteile_mpd) 
+Siehe [Vorteile mpd](DOC_Vorteile_mpd) 
