@@ -35,13 +35,4 @@ Der Scheduler arbeitet Zeitabhängig die folgenden Aufgaben ab:
  * Prüfen ob wirklich abgespielt wird und volle Lautstärke eingestellt
 
 ## Vorteile gegenüber mAirlist
-* Bei kurzfristigen Änderungen kein Remotezugriff auf mAirlist-Rechner nötig. Durch mpd-Clients ist die Änderung der Playlist sogar vom Smartphone aus möglich
-* Abfrage des Status und Übernahme von Fehlern in das Logging-System von admin-srb einfacher
-* Kurzfristige Verwendung neuer Titel, da Datenbank durch den Scheduler bzw. mpd-Clients updatebar ist
-* Direkte Anbindung an admin-srb. Bei Fehlern in der Sendebuchung können durch admin-srb Korrekturen vorgenommen werden, die so mit mAirlist unmöglich bzw. schwer zu realisieren sind
-* Bei Buchungsfehlern kann per mpd-Client in der agespielten Audiodatei gespult werden
-* Bei Stream-Übernahmen über mehrere Stunden wird der Stream nicht unterbrochen
-* Bei Überhang von wenigen Sekunden eines gerade gespielten Titels zur vollen Stunde wird der Titel nicht vorzeitig ausgeblendet
-* Für den Fall eines, sehr seltenen, Totalcrashes des Play-Out-Servers, wird das Play-Out nach dem Neustart an der Stelle des Absturzes fortgesetzt.
-* Durch die Verwendung von Extra- und Alternativen Musik-Playlisten ist die einfache und schnelle Änderung des Pools der Musikdateien duch einfaches Hineinkopieren neuer Titel scheller und ohne expliziten Zugriff auf den Play-Out-Server realisierbar
-* Leerlauf lässt sich durch direktere Kontrolle des mpd-Servers besser verhindern
+Siehe [Vorteile](DOC_Vorteile_mpd) 
