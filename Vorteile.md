@@ -18,7 +18,7 @@ in einem Schritt, deshalb keine "Doppelbedienung" nötig (z.B. Verwaltung und Ra
 
 [[img/admin-srb-sg-detail-1.png]]
 
-* Sendeverwaltung steuert mAirList oder mpd direkt (Mehr Möglichkeiten mit mpd)
+* Sendeverwaltung steuert mAirList oder mpd direkt (Mehr Möglichkeiten mit mpd: [Vorteile mpd](DOC_Vorteile_mpd) )
 * deshalb für normale Bediener keine Kenntisse in mAirlist/mpd nötig
 * Kompfortable Vorhörmöglichkeit geplanter Sendungen
 * Automatisierte Archivierung der Sendungen 
