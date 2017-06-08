@@ -12,11 +12,13 @@ Haupt- und Play-Out-Server sind redundant ausgeführt und arbeiten in der Regel 
 
 
 ### Z.B. Server B im Redundanzmodus
-* Syncronisation der Datenbank mit Server A
+* Syncronisation der Datenbank auf Server B mit DB auf Server A
+
   Täglich erfolgt die Synchronisation der Datenbank 
   mit der DB-Sicherung vom Abend. Zeit, siehe [systemweite crontab ](https://github.com/srb-fm/admin-srb/blob/master/stuff/crontab_sys_entrys.template)
 
 * Synchronisation der Play-Out-Dateien 
+
   Täglich erfolgt die Synchronisation der Play-Out Dateien:
   Infotime, Sendung. Lay-Out, Rotation, Zeit, siehe [systemweite crontab ](https://github.com/srb-fm/admin-srb/blob/master/stuff/crontab_sys_entrys.template)
 
