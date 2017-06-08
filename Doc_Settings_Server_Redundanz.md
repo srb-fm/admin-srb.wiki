@@ -8,8 +8,7 @@ Haupt- und Play-Out-Server sind redundant ausgeführt und arbeiten in der Regel 
 
 ### Grundeinstellungen Server
 * Server A ist z.B. aktiver Hauptserver mit Play-Out-Server-A (A/A)
-* Server B ist fertig konfiguriert
-* Server B laeuft als redundanter Ersatzserver
+* Server B laeuft als redundanter Ersatzserver mit Play-Out-Server-B
 
 
 ### Z.B. Server B im Redundanzmodus
