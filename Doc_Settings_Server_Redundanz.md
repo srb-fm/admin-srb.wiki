@@ -29,6 +29,9 @@ Zur Liveschaltung wäre folgendes nötig auf Server B:
 
 * Intra/Einstellungen/Server aktiv ändern auf: B/B/A (Dies muss nur im Fall einer "ausserplanmässigen" Umstellung manuell durchgeführt werden. Sonst wird es durch das tool [server_active_update.py] erledigt)
 * Intra/Einstellungen/Musik-Rotation Play-Out-Server Param 1: Pfad zu Rotation Server B ändern
+
+Falls Play-Out-Server-B nicht läuft
+
 * Play-Out-Server-B starten
 * Falls die Playlist leer ist, manuell einige Songs zufügen
 * Sende-Audioausgänge auf Play-Out-Server-B umstecken
