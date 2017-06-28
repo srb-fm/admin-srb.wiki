@@ -1,4 +1,4 @@
-# Server-Redundanz und Liveschaltung des redundanten Servers
+# Server-Redundanz - Liveschaltung der redundanten Serverlinie
 ### Allgemein
 Das Play-Out-System besteht aus Haupt-Server, Play-Out-Server und Stream-Server.
 Haupt- und Play-Out-Server sind redundant ausgeführt und arbeiten in der Regel in der jeweiligen "Linie", z.B.:
