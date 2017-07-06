@@ -9,5 +9,6 @@ Folgende Schritte sind dazu nötig, in den Admin-SRB Einstellungen:
  1. Einstellung der Server-Linie in den Admin-SRB-Einstellungen ändern (z.B. von A-A_A auf A-B-A)
 
 Auf dem zu aktivierenden Play-Out-Server:
+
  2. DB-Zugang überprüfen, falls nötig ändern
  3. Pfad in der mpd-config zu dem Audioverzeichnis überprüfen, falls nötig
