@@ -16,6 +16,7 @@ Auf dem zu aktivierenden Play-Out-Server:
  3. Pfad in der mpd-config zu dem Audioverzeichnis überprüfen, falls nötig
 
 Im Detail:
+
  Zu 1. Via Admin-SRB-Intra, Hauptmenü [Weitere/Einstellungen/Einstellungen listen] [Server aktiv] aufrufen und ändern
 
  Zu 2. Auf dem zu aktivierenden Play-Out-Server die Datei "srb-tools/db_config.py" aufrufen und falls nötig Zugangsadaten ändern
