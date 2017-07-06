@@ -26,4 +26,4 @@ Auf dem zu aktivierenden Play-Out-Server:
   * [music_directory] und
   * [playlist_directory]
 
- die Pfade Ändern, sodass mpd die Daten vom aktiven Server bezieht
+ die Pfade ändern, sodass mpd die Daten vom aktiven Server bezieht
