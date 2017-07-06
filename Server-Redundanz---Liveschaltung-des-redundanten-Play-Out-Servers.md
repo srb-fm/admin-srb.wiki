@@ -15,4 +15,14 @@ Auf dem zu aktivierenden Play-Out-Server:
  2. DB-Zugang überprüfen, falls nötig ändern
  3. Pfad in der mpd-config zu dem Audioverzeichnis überprüfen, falls nötig
 
-Zu 1. Via Admin-SRB-Intra, Hauptmenü [Weitere/Einstellungen/Einstellungen listen] [Server aktiv] aufrufen und ändern
+Im Detail:
+ Zu 1. Via Admin-SRB-Intra, Hauptmenü [Weitere/Einstellungen/Einstellungen listen] [Server aktiv] aufrufen und ändern
+
+ Zu 2. Auf dem zu aktivierenden Play-Out-Server die Datei "srb-tools/db_config.py" aufrufen und falls nötig Zugangsadaten ändern
+
+ Zu 3. Auf dem zu aktivierenden Play-Out-Server die Datei "srb-mpd/mpd.conf" aufrufen und falls nötig in den Abschnitten 
+
+  * [music_directory] und
+  * [playlist_directory]
+
+ die Pfade Ändern, sodass mpd die Daten vom aktiven Server bezieht
