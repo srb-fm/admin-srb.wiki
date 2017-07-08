@@ -14,6 +14,7 @@ Auf dem zu aktivierenden Play-Out-Server:
 
  2. DB-Zugang überprüfen, falls nötig ändern
  3. Pfad in der mpd-config zu dem Audioverzeichnis überprüfen, falls nötig
+ 4. Audioverbindung auf diesen Play-Out-Server umstecken
 
 #### Im Detail
 
@@ -26,4 +27,4 @@ Auf dem zu aktivierenden Play-Out-Server:
   * [music_directory] und
   * [playlist_directory]
 
- die Pfade ändern, sodass mpd die Daten vom aktiven Server bezieht
+ die Pfade ändern, sodass mpd die Daten vom aktiven Server bezieht.
