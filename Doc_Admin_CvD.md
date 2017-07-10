@@ -1,8 +1,8 @@
-Hier einige Hinweise/ Hilfestellungen zur Betreuung des Sendesystems durch den jeweiligen CvD.
+Hauptarbeitsmittel zur Qualitätskontrolle für den CvD ist das Info- und Fehlermeldungssystem von Admin-SRB. Es ermöglicht einen Überblick über Abläufe und Unregelmäßigkeiten in der Sendeautomation.
 
 ## Info- und Fehlermeldungssystem via Twitter
 
-Hauptarbeitsmittel ist das Info- und Fehlermeldungssystem von Admin-SRB, welches mit einer beliebigen Twitter-App auf dem Handy genutzt werden kann. Dieses System meldet nur einen Bruchteil der Vorgänge, die im Hintergrund ablaufen.
+Das Info-System kann mit einer beliebigen Twitter-App auf dem Handy genutzt werden. Dieses System meldet nur einen Bruchteil der Vorgänge, die im Hintergrund ablaufen.
 
 ![Twitter App](img/admin-srb-twitter-app-messages.png)
 
