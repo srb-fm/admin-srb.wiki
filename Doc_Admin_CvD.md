@@ -1,4 +1,4 @@
-Hauptarbeitsmittel zur Qualitätskontrolle für den CvD ist das Info- und Fehlermeldungssystem von Admin-SRB. Es ermöglicht einen Überblick über Abläufe und Unregelmäßigkeiten in der Sendeautomation.
+Hauptarbeitsmittel zur Qualitätskontrolle für den CvD ist das Info- und Fehlermeldungssystem von Admin-SRB. Es ermöglicht in Sekunden einen umfassenden Überblick über Abläufe und eventuelle Unregelmäßigkeiten in der Sendeautomation.
 
 ## Info- und Fehlermeldungssystem via Twitter
 
@@ -22,11 +22,11 @@ Aber die Informationen und Fehler des "reduzierten" Infosystems via Twitter (Scr
 
 Der sog. [Log-Tweeter](https://github.com/srb-fm/admin-srb/wiki/Doc_Log_Tweeter) sorgt dafür, dass die Status- und Fehlermeldungen auf die in Admin-SRB hinterlegten Twitteraccounts gesendet werden. Der jeweilige CvD "folgt" dazu dem Twitteraccount, der mit Admin-SRB verknüpft ist (Im Sinne eines Twitter Followers). Damit erhält der CvD die Statusmeldungen. Um auch die Fehlermeldungen zu erhalten, muss der Twitter-Account des jeweiligen CvD in den Einstellungen von Admin-SRB hinterlegt sein.
 
-* Statusmeldungen erscheinen in der Twitter Timeline als normale Tweets (Twitter Follow von Admin-SRB, siehe Bild 1 oben)
+**Statusmeldungen** erscheinen in der Twitter Timeline als normale Tweets (Twitter Follow von Admin-SRB, siehe Bild 1 oben)
 
  * [Regelmäßige Statusmeldungen](https://github.com/srb-fm/admin-srb/wiki/Doc_Messages_common_periodically)
  * [Unregelmäßige Statusmeldungen](https://github.com/srb-fm/admin-srb/wiki/Doc_Messages_common)
 
-* Fehlermeldungen werden  als Twitter Messages versandt (Twitter Messages an Twitter Account des CvD, siehe Bild 3, Spalte 2)
+**Fehlermeldungen** werden  als Twitter Messages versandt (Twitter Messages an Twitter Account des CvD, siehe Bild 3, Spalte 2)
 
  * [Fehlermeldungen](https://github.com/srb-fm/admin-srb/wiki/Doc_Messages_Errors)
